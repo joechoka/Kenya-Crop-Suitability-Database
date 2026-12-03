@@ -34,7 +34,7 @@ The ratings are a planning screen. Verify against the County Climate Risk Profil
 ## Notes on specific entries
 
 - **Mukombero (Mondia whitei):** sometimes called "white ginger" locally. It is a medicinal vine of western Kenya, not true ginger. True ginger is a separate entry.
-- **Vanilla:** commercially proven only in Kwale (Mwapala, Diani), with KALRO Matuga support; rated marginal across the humid coast, lake basin and western Kenya, where KALRO sees potential. Drought is the main risk, so irrigation or reliable rainfall matters. National output is about 15 tonnes a year.
+- **Vanilla:** commercially proven only in Kwale (Mwapala, Diani), with KALRO Matuga support. Rated marginal across the humid coast, lake basin and western Kenya, where KALRO sees potential, and in the warm lower-midland banana belts of Embu, Kirinyaga, Meru, Tharaka Nithi and Murang'a. Taita Taveta is irrigation only (the Taveta banana belt). Vanilla needs 21 to 32 °C, roughly 1,500 to 3,000 mm of well-spread rain with a 2 to 3 month dry spell to flower, and is best below about 1,500 m, so cooler highland banana areas do not qualify. Bananas give good early shade, but the vines need permanent support trees such as Gliricidia or Erythrina. Drought is the main risk. National output is about 15 tonnes a year.
 - **Gum talha (yellow acacia):** *Acacia seyal*, the yellow-barked acacia that yields gum talha. Distinct from gum arabic (*Acacia senegal*).
 - **Vihiga CAIP:** sited on 15 acres of Kenya Railways land at Luanda. A second Vihiga CAIP has been reported but not confirmed in public sources.
 - **VOFA:** VOFA's planned crops (soya, sunflower and others) are from the project owner, not a published source.

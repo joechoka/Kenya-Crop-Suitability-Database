@@ -4470,17 +4470,24 @@
    "Marginal": [
     "Bungoma",
     "Busia",
+    "Embu",
     "Homa Bay",
     "Kakamega",
     "Kilifi",
+    "Kirinyaga",
     "Kisumu",
     "Lamu",
+    "Meru",
     "Migori",
     "Mombasa",
+    "Muranga",
     "Siaya",
+    "Tharaka Nithi",
     "Vihiga"
    ],
-   "Irrigation only": [],
+   "Irrigation only": [
+    "Taita Taveta"
+   ],
    "Controlled environment": []
   }
  },
