@@ -4598,8 +4598,8 @@ Wajir,Lucerne,Fodder & pasture,I,Irrigation only
 Wajir,Leucaena,Fodder & pasture,M,Marginal
 Wajir,Neem,Trees & agroforestry,S,Suitable
 West Pokot,Maize,Cereals & grains,S,Suitable
-West Pokot,Sorghum,Cereals & grains,M,Marginal
-West Pokot,Millet,Cereals & grains,M,Marginal
+West Pokot,Sorghum,Cereals & grains,S,Suitable
+West Pokot,Millet,Cereals & grains,S,Suitable
 West Pokot,Wheat,Cereals & grains,M,Marginal
 West Pokot,Sweet corn baby corn,Cereals & grains,S,Suitable
 West Pokot,Amaranth grain,Cereals & grains,S,Suitable
@@ -4612,7 +4612,7 @@ West Pokot,"Snow peas, sugar snaps & mange tout",Pulses & legumes,M,Marginal
 West Pokot,Butter beans (lima),Pulses & legumes,M,Marginal
 West Pokot,Runner beans,Pulses & legumes,M,Marginal
 West Pokot,Groundnuts,Oil crops,M,Marginal
-West Pokot,Sunflower,Oil crops,M,Marginal
+West Pokot,Sunflower,Oil crops,S,Suitable
 West Pokot,Moringa,Oil crops,M,Marginal
 West Pokot,Castor,Oil crops,M,Marginal
 West Pokot,Irish potato,Roots & tubers,S,Suitable
@@ -4643,7 +4643,7 @@ West Pokot,Swiss chard,Vegetables,S,Suitable
 West Pokot,Rhubarb,Vegetables,M,Marginal
 West Pokot,Brussels sprouts,Vegetables,M,Marginal
 West Pokot,Spring onions,Vegetables,S,Suitable
-West Pokot,Mango,Fruits,M,Marginal
+West Pokot,Mango,Fruits,S,Suitable
 West Pokot,Apple,Fruits,M,Marginal
 West Pokot,Pawpaw,Fruits,M,Marginal
 West Pokot,Passion fruit,Fruits,M,Marginal

@@ -79,7 +79,8 @@
     "Siaya",
     "Taita Taveta",
     "Tana River",
-    "Tharaka Nithi"
+    "Tharaka Nithi",
+    "West Pokot"
    ],
    "Marginal": [
     "Bungoma",
@@ -96,8 +97,7 @@
     "Narok",
     "Nyeri",
     "Samburu",
-    "Vihiga",
-    "West Pokot"
+    "Vihiga"
    ],
    "Irrigation only": [
     "Mandera",
@@ -126,12 +126,12 @@
     "Meru",
     "Siaya",
     "Tharaka Nithi",
-    "Vihiga"
+    "Vihiga",
+    "West Pokot"
    ],
    "Marginal": [
     "Kisumu",
-    "Nakuru",
-    "West Pokot"
+    "Nakuru"
    ],
    "Irrigation only": [],
    "Controlled environment": []
@@ -899,7 +899,8 @@
     "Siaya",
     "Trans Nzoia",
     "Uasin Gishu",
-    "Vihiga"
+    "Vihiga",
+    "West Pokot"
    ],
    "Marginal": [
     "Baringo",
@@ -916,8 +917,7 @@
     "Nandi",
     "Narok",
     "Nyeri",
-    "Tharaka Nithi",
-    "West Pokot"
+    "Tharaka Nithi"
    ],
    "Irrigation only": [
     "Garissa"
@@ -2988,7 +2988,8 @@
     "Lamu",
     "Machakos",
     "Makueni",
-    "Muranga"
+    "Muranga",
+    "West Pokot"
    ],
    "Marginal": [
     "Baringo",
@@ -3000,8 +3001,7 @@
     "Migori",
     "Mombasa",
     "Tharaka Nithi",
-    "Vihiga",
-    "West Pokot"
+    "Vihiga"
    ],
    "Irrigation only": [
     "Garissa",
