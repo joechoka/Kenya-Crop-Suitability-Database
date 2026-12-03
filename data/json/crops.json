@@ -4464,12 +4464,20 @@
   "slug": "vanilla",
   "category": "Herbs & spices",
   "counties": {
-   "Suitable": [],
+   "Suitable": [
+    "Kwale"
+   ],
    "Marginal": [
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
     "Kakamega",
     "Kilifi",
-    "Kwale",
+    "Kisumu",
     "Lamu",
+    "Migori",
+    "Mombasa",
+    "Siaya",
     "Vihiga"
    ],
    "Irrigation only": [],

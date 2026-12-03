@@ -256,6 +256,7 @@ Bungoma,Thyme,Herbs & spices,M,Marginal
 Bungoma,Lemongrass,Herbs & spices,S,Suitable
 Bungoma,Ginger,Herbs & spices,M,Marginal
 Bungoma,Turmeric,Herbs & spices,M,Marginal
+Bungoma,Vanilla,Herbs & spices,M,Marginal
 Bungoma,Oregano,Herbs & spices,M,Marginal
 Bungoma,Sage,Herbs & spices,M,Marginal
 Bungoma,Chives,Herbs & spices,S,Suitable
@@ -357,6 +358,7 @@ Busia,Thyme,Herbs & spices,M,Marginal
 Busia,Lemongrass,Herbs & spices,S,Suitable
 Busia,Ginger,Herbs & spices,M,Marginal
 Busia,Turmeric,Herbs & spices,M,Marginal
+Busia,Vanilla,Herbs & spices,M,Marginal
 Busia,Bird's eye chilli,Herbs & spices,M,Marginal
 Busia,Oregano,Herbs & spices,M,Marginal
 Busia,Sage,Herbs & spices,M,Marginal
@@ -785,6 +787,7 @@ Homa Bay,Dill,Herbs & spices,S,Suitable
 Homa Bay,Rosemary,Herbs & spices,M,Marginal
 Homa Bay,Thyme,Herbs & spices,M,Marginal
 Homa Bay,Lemongrass,Herbs & spices,S,Suitable
+Homa Bay,Vanilla,Herbs & spices,M,Marginal
 Homa Bay,Bird's eye chilli,Herbs & spices,M,Marginal
 Homa Bay,Oregano,Herbs & spices,M,Marginal
 Homa Bay,Sage,Herbs & spices,M,Marginal
@@ -1721,6 +1724,7 @@ Kisumu,Dill,Herbs & spices,S,Suitable
 Kisumu,Rosemary,Herbs & spices,M,Marginal
 Kisumu,Thyme,Herbs & spices,M,Marginal
 Kisumu,Lemongrass,Herbs & spices,S,Suitable
+Kisumu,Vanilla,Herbs & spices,M,Marginal
 Kisumu,Bird's eye chilli,Herbs & spices,M,Marginal
 Kisumu,Oregano,Herbs & spices,M,Marginal
 Kisumu,Sage,Herbs & spices,M,Marginal
@@ -1928,7 +1932,7 @@ Kwale,Turmeric,Herbs & spices,M,Marginal
 Kwale,Black pepper,Herbs & spices,M,Marginal
 Kwale,Cloves,Herbs & spices,M,Marginal
 Kwale,Cinnamon,Herbs & spices,M,Marginal
-Kwale,Vanilla,Herbs & spices,M,Marginal
+Kwale,Vanilla,Herbs & spices,S,Suitable
 Kwale,Bird's eye chilli,Herbs & spices,S,Suitable
 Kwale,Nutmeg,Herbs & spices,M,Marginal
 Kwale,Oregano,Herbs & spices,M,Marginal
@@ -2752,6 +2756,7 @@ Migori,Dill,Herbs & spices,S,Suitable
 Migori,Rosemary,Herbs & spices,M,Marginal
 Migori,Thyme,Herbs & spices,M,Marginal
 Migori,Lemongrass,Herbs & spices,S,Suitable
+Migori,Vanilla,Herbs & spices,M,Marginal
 Migori,Bird's eye chilli,Herbs & spices,M,Marginal
 Migori,Oregano,Herbs & spices,M,Marginal
 Migori,Sage,Herbs & spices,M,Marginal
@@ -2822,6 +2827,7 @@ Mombasa,Dill,Herbs & spices,M,Marginal
 Mombasa,Rosemary,Herbs & spices,M,Marginal
 Mombasa,Thyme,Herbs & spices,M,Marginal
 Mombasa,Lemongrass,Herbs & spices,M,Marginal
+Mombasa,Vanilla,Herbs & spices,M,Marginal
 Mombasa,Oregano,Herbs & spices,M,Marginal
 Mombasa,Sage,Herbs & spices,M,Marginal
 Mombasa,Chives,Herbs & spices,M,Marginal
@@ -3816,6 +3822,7 @@ Siaya,Dill,Herbs & spices,S,Suitable
 Siaya,Rosemary,Herbs & spices,M,Marginal
 Siaya,Thyme,Herbs & spices,M,Marginal
 Siaya,Lemongrass,Herbs & spices,S,Suitable
+Siaya,Vanilla,Herbs & spices,M,Marginal
 Siaya,Bird's eye chilli,Herbs & spices,M,Marginal
 Siaya,Oregano,Herbs & spices,M,Marginal
 Siaya,Sage,Herbs & spices,M,Marginal
