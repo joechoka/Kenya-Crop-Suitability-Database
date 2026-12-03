@@ -1,0 +1,31 @@
+{
+ "name": "Kenya Crop Suitability Database",
+ "version": "2026-12-03",
+ "counties": 47,
+ "crops": 191,
+ "categories": [
+  "Cereals & grains",
+  "Pulses & legumes",
+  "Oil crops",
+  "Roots & tubers",
+  "Vegetables",
+  "Fruits",
+  "Nuts",
+  "Herbs & spices",
+  "Essential oils & medicinal",
+  "Mushrooms",
+  "Industrial & cash crops",
+  "Gums & resins",
+  "Floriculture & ornamentals",
+  "Fodder & pasture",
+  "Trees & agroforestry"
+ ],
+ "rating_codes": {
+  "S": "Suitable",
+  "M": "Marginal",
+  "I": "Irrigation only",
+  "C": "Controlled environment"
+ },
+ "source": "https://github.com/joechoka/Kenya-Crop-Suitability-Database",
+ "caveat": "Crop ratings are a first screen from agro-ecological zoning plus KALRO and AFA guidance; verify locally before investment or credit decisions."
+}

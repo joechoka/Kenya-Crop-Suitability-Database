@@ -54,3 +54,30 @@ with open(f'{out}/crop_list.csv','w',newline='',encoding='utf-8') as fh:
         cnt={k:sum(r['Crop_'+c]==k for r in rows) for k in 'SMIC'}
         w.writerow([nice(c),CAT[c],cnt['S'],cnt['M'],cnt['I'],cnt['C'],'; '.join(disp(r['County']) for r in rows if r['Crop_'+c]=='S')])
 print(len(crops),'crops', len(set(CAT[c] for c in crops)),'categories')
+
+# ---- JSON outputs for websites, apps and other projects ----
+import json, os, datetime
+jdir=os.path.join(out,'json'); os.makedirs(jdir,exist_ok=True)
+slug=lambda t:''.join(ch if ch.isalnum() else '-' for ch in t.lower()).strip('-').replace('--','-')
+meta={'name':'Kenya Crop Suitability Database','version':datetime.date.today().isoformat(),
+      'counties':len(rows),'crops':len(crops),'categories':order,
+      'rating_codes':{k:v for k,v in LBL.items()},
+      'source':'https://github.com/joechoka/Kenya-Crop-Suitability-Database',
+      'caveat':'Crop ratings are a first screen from agro-ecological zoning plus KALRO and AFA guidance; verify locally before investment or credit decisions.'}
+counties=[]
+for r in rows:
+    ratings={LBL[k]:[nice(c) for c in crops if r['Crop_'+c]==k] for k in 'SMIC'}
+    counties.append({'county':disp(r['County']),'slug':slug(disp(r['County'])),
+        'caip':{'ward':r['Ward'] or None,'site':r['Descriptio'] or None,'site_identified':r['VC']!='Not yet identified',
+                'value_chains':r['VC2_Value_chains'] or None,'status_notes':r['Status_note'] or None},
+        'aez':{'zones':r['AEZ_Zones'],'potential':r['AEZ_Potential']},
+        'afa_edible_oil_project':r['AFA_Edible_Oil_Project']=='Yes',
+        'kalro_centre':r['KALRO_Centre_in_County'],
+        'crops':ratings})
+cropobjs=[]
+for c in crops:
+    cropobjs.append({'crop':nice(c),'slug':slug(nice(c)),'category':CAT[c],
+        'counties':{LBL[k]:[disp(r['County']) for r in rows if r['Crop_'+c]==k] for k in 'SMIC'}})
+for name,obj in (('meta.json',meta),('counties.json',counties),('crops.json',cropobjs)):
+    json.dump(obj,open(os.path.join(jdir,name),'w',encoding='utf-8'),ensure_ascii=False,indent=1)
+print('json written')

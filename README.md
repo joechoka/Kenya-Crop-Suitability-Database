@@ -18,6 +18,12 @@ It is built to support agribusiness planning, value-chain targeting and agricult
 | `data/raw/caips_master.csv` | The master file the others are generated from |
 | `scripts/export_data.py` | Regenerates the four data files from the master file |
 | `docs/legend_and_sources.md` | Rating codes, AEZ codes, method and sources |
+| `data/json/` | The same data as JSON (`counties.json`, `crops.json`, `meta.json`) for websites and apps |
+| `docs/INTEGRATION.md` | Stable links and examples for plugging websites, business plans, Excel and Google Sheets into this database |
+
+## Plugging other projects in
+
+This repository is the single source of truth: other projects read from its stable links rather than keeping copies. See [docs/INTEGRATION.md](docs/INTEGRATION.md).
 
 ## Rating codes
 

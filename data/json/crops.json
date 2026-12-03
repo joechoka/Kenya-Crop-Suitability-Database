@@ -1,0 +1,7170 @@
+[
+ {
+  "crop": "Maize",
+  "slug": "maize",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Marsabit",
+    "Nairobi",
+    "Samburu"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Sorghum",
+  "slug": "sorghum",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kisumu",
+    "Kitui",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Garissa",
+    "Isiolo",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Marsabit",
+    "Nakuru",
+    "Narok",
+    "Nyeri",
+    "Samburu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Mandera",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Millet",
+  "slug": "millet",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kitui",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Siaya",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Kakamega",
+    "Kisumu",
+    "Nakuru",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Rice",
+  "slug": "rice",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [
+    "Kirinyaga",
+    "Kisumu"
+   ],
+   "Marginal": [
+    "Migori"
+   ],
+   "Irrigation only": [
+    "Baringo",
+    "Busia",
+    "Embu",
+    "Garissa",
+    "Homa Bay",
+    "Kakamega",
+    "Kilifi",
+    "Kwale",
+    "Lamu",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Wheat",
+  "slug": "wheat",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [
+    "Elgeyo Marakwet",
+    "Laikipia",
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Meru",
+    "Nyeri",
+    "Samburu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Barley",
+  "slug": "barley",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [
+    "Elgeyo Marakwet",
+    "Laikipia",
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Meru"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Oats",
+  "slug": "oats",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Sweet corn baby corn",
+  "slug": "sweet-corn-baby-corn",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi",
+    "Nyandarua"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Amaranth grain",
+  "slug": "amaranth-grain",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Quinoa",
+  "slug": "quinoa",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Chia",
+  "slug": "chia",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Laikipia",
+    "Machakos",
+    "Nakuru",
+    "Narok",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Teff",
+  "slug": "teff",
+  "category": "Cereals & grains",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Laikipia",
+    "Machakos",
+    "Meru",
+    "Nakuru",
+    "Narok",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Beans",
+  "slug": "beans",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Kitui",
+    "Marsabit",
+    "Nairobi",
+    "Samburu"
+   ],
+   "Irrigation only": [
+    "Isiolo"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Green grams",
+  "slug": "green-grams",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Embu",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Taita Taveta",
+    "Tana River",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Homa Bay",
+    "Isiolo",
+    "Kajiado",
+    "Kirinyaga",
+    "Kisumu",
+    "Marsabit",
+    "Muranga",
+    "Nyeri",
+    "Turkana",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Mandera",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cowpeas",
+  "slug": "cowpeas",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Embu",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Taita Taveta",
+    "Tana River",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Homa Bay",
+    "Isiolo",
+    "Kajiado",
+    "Kirinyaga",
+    "Marsabit",
+    "Muranga",
+    "Nyeri",
+    "Turkana",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Mandera",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Pigeon peas",
+  "slug": "pigeon-peas",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kitui",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Kilifi",
+    "Kirinyaga",
+    "Kwale",
+    "Laikipia",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nyeri"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Bambara nuts",
+  "slug": "bambara-nuts",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Busia",
+    "Kakamega",
+    "Kilifi",
+    "Kwale",
+    "Siaya"
+   ],
+   "Marginal": [
+    "Homa Bay",
+    "Kitui",
+    "Lamu",
+    "Makueni",
+    "Migori",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Chickpeas",
+  "slug": "chickpeas",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Bomet",
+    "Embu",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Nakuru",
+    "Narok",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Garden peas",
+  "slug": "garden-peas",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Dolichos lablab",
+  "slug": "dolichos-lablab",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kitui",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Kiambu",
+    "Kirinyaga",
+    "Muranga",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Snow peas, sugar snaps & mange tout",
+  "slug": "snow-peas-sugar-snaps--mange-tout",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kisii",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Lentils",
+  "slug": "lentils",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Butter beans (lima)",
+  "slug": "butter-beans-lima",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Laikipia",
+    "Lamu",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Runner beans",
+  "slug": "runner-beans",
+  "category": "Pulses & legumes",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kisii",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Soya",
+  "slug": "soya",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Busia",
+    "Kakamega",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kwale",
+    "Machakos",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Nyamira",
+    "Siaya"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Groundnuts",
+  "slug": "groundnuts",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Homa Bay",
+    "Kakamega",
+    "Kisumu",
+    "Migori",
+    "Siaya"
+   ],
+   "Marginal": [
+    "Kilifi",
+    "Kisii",
+    "Kitui",
+    "Kwale",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Sunflower",
+  "slug": "sunflower",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kakamega",
+    "Kisumu",
+    "Meru",
+    "Migori",
+    "Nakuru",
+    "Siaya",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Muranga",
+    "Nandi",
+    "Narok",
+    "Nyeri",
+    "Tharaka Nithi",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Garissa"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Simsim",
+  "slug": "simsim",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [
+    "Busia",
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Marginal": [
+    "Homa Bay",
+    "Kisumu",
+    "Kitui",
+    "Makueni",
+    "Migori",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River"
+   ],
+   "Irrigation only": [
+    "Garissa"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Canola",
+  "slug": "canola",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Laikipia"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Oil palm",
+  "slug": "oil-palm",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [
+    "Busia"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Homa Bay",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kwale",
+    "Lamu",
+    "Siaya",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Coconut",
+  "slug": "coconut",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Marginal": [
+    "Mombasa"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Moringa",
+  "slug": "moringa",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Busia",
+    "Homa Bay",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River"
+   ],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Embu",
+    "Garissa",
+    "Isiolo",
+    "Kajiado",
+    "Marsabit",
+    "Meru",
+    "Mombasa",
+    "Tharaka Nithi",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Mandera",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Castor",
+  "slug": "castor",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Busia",
+    "Homa Bay",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Machakos",
+    "Makueni",
+    "Siaya",
+    "Taita Taveta"
+   ],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kajiado",
+    "Kisumu",
+    "Lamu",
+    "Meru",
+    "Migori",
+    "Tana River",
+    "Tharaka Nithi",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Jojoba",
+  "slug": "jojoba",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Garissa",
+    "Isiolo",
+    "Kajiado",
+    "Kitui",
+    "Laikipia",
+    "Makueni",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [
+    "Turkana"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Safflower",
+  "slug": "safflower",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Nakuru",
+    "Narok"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Linseed",
+  "slug": "linseed",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Laikipia",
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Jatropha",
+  "slug": "jatropha",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Busia",
+    "Embu",
+    "Garissa",
+    "Homa Bay",
+    "Isiolo",
+    "Kajiado",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River",
+    "Tharaka Nithi",
+    "Turkana"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cassava",
+  "slug": "cassava",
+  "category": "Roots & tubers",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kwale",
+    "Lamu",
+    "Migori",
+    "Siaya",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kitui",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Mombasa",
+    "Muranga",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Sweet potato",
+  "slug": "sweet-potato",
+  "category": "Roots & tubers",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kakamega",
+    "Kisii",
+    "Kisumu",
+    "Migori",
+    "Nyamira",
+    "Siaya",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Meru",
+    "Muranga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Irish potato",
+  "slug": "irish-potato",
+  "category": "Roots & tubers",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Embu",
+    "Kisii",
+    "Muranga",
+    "Nairobi",
+    "Nyamira"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Arrowroots",
+  "slug": "arrowroots",
+  "category": "Roots & tubers",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kakamega",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Meru",
+    "Muranga",
+    "Nyamira",
+    "Nyeri",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Kericho",
+    "Nandi",
+    "Siaya",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Yams",
+  "slug": "yams",
+  "category": "Roots & tubers",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Busia",
+    "Embu",
+    "Kakamega",
+    "Kiambu",
+    "Kilifi",
+    "Kisii",
+    "Kwale",
+    "Meru",
+    "Muranga",
+    "Siaya",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Carrots",
+  "slug": "carrots",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Kakamega",
+    "Machakos",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Kajiado"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "French beans",
+  "slug": "french-beans",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Kisii",
+    "Makueni",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [
+    "Baringo",
+    "Kajiado",
+    "Laikipia",
+    "Taita Taveta"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Chillies",
+  "slug": "chillies",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Siaya"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Kakamega",
+    "Kirinyaga",
+    "Muranga",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [
+    "Baringo",
+    "Garissa",
+    "Kajiado",
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Tomatoes",
+  "slug": "tomatoes",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi",
+    "Nyandarua"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Onions",
+  "slug": "onions",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Kisii",
+    "Mombasa",
+    "Nairobi",
+    "Nyamira"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cabbages kale",
+  "slug": "cabbages-kale",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Kilifi",
+    "Kwale",
+    "Lamu",
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Leafy vegetables (ALVs)",
+  "slug": "leafy-vegetables-alvs",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Garlic",
+  "slug": "garlic",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Narok",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kisii",
+    "Muranga",
+    "Nandi",
+    "Nyamira",
+    "Nyandarua",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Kajiado"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Leeks",
+  "slug": "leeks",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Capsicum",
+  "slug": "capsicum",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi",
+    "Nyandarua"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cucumber",
+  "slug": "cucumber",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi",
+    "Nyandarua"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Courgette",
+  "slug": "courgette",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi",
+    "Nyandarua"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Brinjal",
+  "slug": "brinjal",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kisii",
+    "Mombasa",
+    "Nairobi",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Okra",
+  "slug": "okra",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kisii",
+    "Mombasa",
+    "Nairobi",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Asian vegetables",
+  "slug": "asian-vegetables",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kisii",
+    "Mombasa",
+    "Nairobi",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Pumpkin",
+  "slug": "pumpkin",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Butternut",
+  "slug": "butternut",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Spinach",
+  "slug": "spinach",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Lettuce",
+  "slug": "lettuce",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Beetroot",
+  "slug": "beetroot",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Broccoli & cauliflower",
+  "slug": "broccoli--cauliflower",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Asparagus",
+  "slug": "asparagus",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kisii",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Kajiado"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Celery",
+  "slug": "celery",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Radish",
+  "slug": "radish",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Turnip",
+  "slug": "turnip",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Swiss chard",
+  "slug": "swiss-chard",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Rhubarb",
+  "slug": "rhubarb",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Meru",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Muranga",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Brussels sprouts",
+  "slug": "brussels-sprouts",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Meru",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Muranga",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Spring onions",
+  "slug": "spring-onions",
+  "category": "Vegetables",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Avocado",
+  "slug": "avocado",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Meru",
+    "Muranga",
+    "Nandi",
+    "Nyamira",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Kakamega",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Nairobi",
+    "Nakuru",
+    "Narok",
+    "Taita Taveta",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Mango",
+  "slug": "mango",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Muranga"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Homa Bay",
+    "Kiambu",
+    "Kirinyaga",
+    "Meru",
+    "Migori",
+    "Mombasa",
+    "Tharaka Nithi",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Taita Taveta",
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Banana",
+  "slug": "banana",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Embu",
+    "Kakamega",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nyamira",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Busia",
+    "Homa Bay",
+    "Kericho",
+    "Kilifi",
+    "Kisumu",
+    "Kwale",
+    "Nandi",
+    "Siaya"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Mandera",
+    "Taita Taveta",
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Pineapple",
+  "slug": "pineapple",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Kilifi",
+    "Muranga"
+   ],
+   "Marginal": [
+    "Kwale"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Apple",
+  "slug": "apple",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Taita Taveta",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Citrus",
+  "slug": "citrus",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Muranga",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Busia",
+    "Homa Bay",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisumu",
+    "Migori",
+    "Siaya"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Pawpaw",
+  "slug": "pawpaw",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kakamega",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Kiambu",
+    "Kisii",
+    "Mombasa",
+    "Nyamira",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Baringo",
+    "Garissa",
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Passion fruit",
+  "slug": "passion-fruit",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Meru",
+    "Muranga",
+    "Nandi",
+    "Nyamira",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Busia",
+    "Homa Bay",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Nakuru",
+    "Narok",
+    "Siaya",
+    "Taita Taveta",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Watermelon",
+  "slug": "watermelon",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Homa Bay",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori"
+   ],
+   "Marginal": [
+    "Busia",
+    "Embu",
+    "Kisumu",
+    "Meru",
+    "Siaya",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [
+    "Baringo",
+    "Garissa",
+    "Isiolo",
+    "Kajiado",
+    "Tana River",
+    "Turkana"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Pomegranate",
+  "slug": "pomegranate",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Strawberries",
+  "slug": "strawberries",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kericho",
+    "Kiambu",
+    "Meru",
+    "Muranga",
+    "Nairobi",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Tree tomato",
+  "slug": "tree-tomato",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Date palm",
+  "slug": "date-palm",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [],
+   "Irrigation only": [
+    "Baringo",
+    "Garissa",
+    "Mandera",
+    "Marsabit",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Guava",
+  "slug": "guava",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kakamega",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nyamira",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Jackfruit",
+  "slug": "jackfruit",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kakamega",
+    "Kisumu",
+    "Migori",
+    "Siaya"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Pears",
+  "slug": "pears",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Taita Taveta",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Plums",
+  "slug": "plums",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Taita Taveta",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Peaches",
+  "slug": "peaches",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Taita Taveta",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Loquat",
+  "slug": "loquat",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Taita Taveta",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Grapes",
+  "slug": "grapes",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Nakuru"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Dragon fruit",
+  "slug": "dragon-fruit",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Muranga",
+    "Nairobi",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Blueberries",
+  "slug": "blueberries",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kericho",
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Raspberries",
+  "slug": "raspberries",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kericho",
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cape gooseberry",
+  "slug": "cape-gooseberry",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Soursop",
+  "slug": "soursop",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Marginal": [
+    "Busia",
+    "Homa Bay",
+    "Kakamega",
+    "Kisumu",
+    "Migori",
+    "Mombasa",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Custard apple",
+  "slug": "custard-apple",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Busia",
+    "Homa Bay",
+    "Kirinyaga",
+    "Kisumu",
+    "Migori",
+    "Mombasa",
+    "Muranga",
+    "Siaya",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Figs",
+  "slug": "figs",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Kiambu",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyeri",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Kiwi",
+  "slug": "kiwi",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kericho",
+    "Kiambu",
+    "Kisii",
+    "Meru",
+    "Muranga",
+    "Nandi",
+    "Nyandarua",
+    "Nyeri"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Sweet melon",
+  "slug": "sweet-melon",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni"
+   ],
+   "Marginal": [
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kisumu",
+    "Meru",
+    "Migori",
+    "Siaya",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [
+    "Baringo",
+    "Garissa",
+    "Isiolo",
+    "Kajiado",
+    "Tana River",
+    "Turkana"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Lychee",
+  "slug": "lychee",
+  "category": "Fruits",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Embu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kwale",
+    "Lamu",
+    "Meru",
+    "Muranga",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Macadamia",
+  "slug": "macadamia",
+  "category": "Nuts",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Meru",
+    "Muranga",
+    "Nyeri",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cashew",
+  "slug": "cashew",
+  "category": "Nuts",
+  "counties": {
+   "Suitable": [
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Marginal": [
+    "Mombasa"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Pecan",
+  "slug": "pecan",
+  "category": "Nuts",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyeri"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Basil",
+  "slug": "basil",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Coriander (dhania)",
+  "slug": "coriander-dhania",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Mint",
+  "slug": "mint",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Parsley",
+  "slug": "parsley",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Dill",
+  "slug": "dill",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Rosemary",
+  "slug": "rosemary",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Thyme",
+  "slug": "thyme",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Lemongrass",
+  "slug": "lemongrass",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Ginger",
+  "slug": "ginger",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Bungoma",
+    "Busia",
+    "Embu",
+    "Kakamega",
+    "Kiambu",
+    "Kilifi",
+    "Kisii",
+    "Kwale",
+    "Meru",
+    "Muranga",
+    "Nyamira",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Turmeric",
+  "slug": "turmeric",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Bungoma",
+    "Busia",
+    "Embu",
+    "Kakamega",
+    "Kiambu",
+    "Kilifi",
+    "Kisii",
+    "Kwale",
+    "Meru",
+    "Muranga",
+    "Nyamira",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Black pepper",
+  "slug": "black-pepper",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cloves",
+  "slug": "cloves",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cinnamon",
+  "slug": "cinnamon",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Vanilla",
+  "slug": "vanilla",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kakamega",
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cardamom",
+  "slug": "cardamom",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kakamega",
+    "Kisii",
+    "Nyamira",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Paprika",
+  "slug": "paprika",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kirinyaga",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Meru"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Bird's eye chilli",
+  "slug": "bird-s-eye-chilli",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Marginal": [
+    "Busia",
+    "Homa Bay",
+    "Kisumu",
+    "Kitui",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Siaya",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Nutmeg",
+  "slug": "nutmeg",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kilifi",
+    "Kwale",
+    "Lamu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Fenugreek",
+  "slug": "fenugreek",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Embu",
+    "Kajiado",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Nakuru"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cumin",
+  "slug": "cumin",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Laikipia",
+    "Machakos",
+    "Makueni",
+    "Nakuru",
+    "Narok"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Oregano",
+  "slug": "oregano",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Sage",
+  "slug": "sage",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Chives",
+  "slug": "chives",
+  "category": "Herbs & spices",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Lavender",
+  "slug": "lavender",
+  "category": "Essential oils & medicinal",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kirinyaga",
+    "Kisii",
+    "Muranga",
+    "Nandi",
+    "Nyamira",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Chamomile",
+  "slug": "chamomile",
+  "category": "Essential oils & medicinal",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kirinyaga",
+    "Kisii",
+    "Muranga",
+    "Nandi",
+    "Nyamira",
+    "Tharaka Nithi",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Rose geranium",
+  "slug": "rose-geranium",
+  "category": "Essential oils & medicinal",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kisii",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Tea tree",
+  "slug": "tea-tree",
+  "category": "Essential oils & medicinal",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Embu",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kwale",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Citronella",
+  "slug": "citronella",
+  "category": "Essential oils & medicinal",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kisii",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Vetiver",
+  "slug": "vetiver",
+  "category": "Essential oils & medicinal",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Mombasa",
+    "Nairobi",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Artemisia",
+  "slug": "artemisia",
+  "category": "Essential oils & medicinal",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Embu",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Nyamira",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Laikipia",
+    "Narok",
+    "Nyandarua",
+    "Tharaka Nithi",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Roselle (hibiscus)",
+  "slug": "roselle-hibiscus",
+  "category": "Essential oils & medicinal",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Garissa",
+    "Isiolo",
+    "Mombasa"
+   ],
+   "Irrigation only": [
+    "Tana River",
+    "Turkana"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Mushrooms oyster",
+  "slug": "mushrooms-oyster",
+  "category": "Mushrooms",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [],
+   "Irrigation only": [],
+   "Controlled environment": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Garissa",
+    "Homa Bay",
+    "Isiolo",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Mandera",
+    "Marsabit",
+    "Meru",
+    "Migori",
+    "Mombasa",
+    "Muranga",
+    "Nairobi",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Samburu",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Turkana",
+    "Uasin Gishu",
+    "Vihiga",
+    "Wajir",
+    "West Pokot"
+   ]
+  }
+ },
+ {
+  "crop": "Mushrooms button",
+  "slug": "mushrooms-button",
+  "category": "Mushrooms",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [],
+   "Irrigation only": [],
+   "Controlled environment": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Garissa",
+    "Homa Bay",
+    "Isiolo",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Mandera",
+    "Marsabit",
+    "Meru",
+    "Migori",
+    "Mombasa",
+    "Muranga",
+    "Nairobi",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Samburu",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Turkana",
+    "Uasin Gishu",
+    "Vihiga",
+    "Wajir",
+    "West Pokot"
+   ]
+  }
+ },
+ {
+  "crop": "Tea",
+  "slug": "tea",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Embu",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Meru",
+    "Muranga",
+    "Nandi",
+    "Nyamira",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Trans Nzoia"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Coffee",
+  "slug": "coffee",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Meru",
+    "Muranga",
+    "Nandi",
+    "Nyamira",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Kakamega",
+    "Kericho",
+    "Machakos",
+    "Makueni",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Sugarcane",
+  "slug": "sugarcane",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Homa Bay",
+    "Kakamega",
+    "Kericho",
+    "Kisumu",
+    "Kwale",
+    "Migori",
+    "Nandi"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Busia",
+    "Kisii",
+    "Siaya",
+    "Trans Nzoia"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cotton",
+  "slug": "cotton",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Busia",
+    "Homa Bay",
+    "Kisumu",
+    "Kitui",
+    "Lamu",
+    "Siaya"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Embu",
+    "Kakamega",
+    "Kilifi",
+    "Kwale",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [
+    "Tana River"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Sisal",
+  "slug": "sisal",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Machakos",
+    "Makueni",
+    "Taita Taveta"
+   ],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Embu",
+    "Isiolo",
+    "Kajiado",
+    "Kiambu",
+    "Laikipia",
+    "Lamu",
+    "Meru",
+    "Nakuru",
+    "Samburu",
+    "Tana River",
+    "Tharaka Nithi",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Pyrethrum",
+  "slug": "pyrethrum",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Kisii",
+    "Nakuru",
+    "Narok",
+    "Nyamira",
+    "Nyandarua"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nandi",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Tobacco",
+  "slug": "tobacco",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Meru",
+    "Migori"
+   ],
+   "Marginal": [
+    "Embu",
+    "Kakamega",
+    "Kirinyaga",
+    "Siaya",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Miraa",
+  "slug": "miraa",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Meru"
+   ],
+   "Marginal": [
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Aloe vera",
+  "slug": "aloe-vera",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Isiolo",
+    "Kajiado",
+    "Kitui",
+    "Laikipia",
+    "Makueni",
+    "Marsabit",
+    "Samburu",
+    "Taita Taveta",
+    "Turkana",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Garissa",
+    "Machakos",
+    "Mandera",
+    "Narok",
+    "Tana River",
+    "Wajir"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Stevia",
+  "slug": "stevia",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Bungoma",
+    "Embu",
+    "Kakamega",
+    "Kericho",
+    "Kirinyaga",
+    "Kisii",
+    "Meru",
+    "Muranga",
+    "Nandi",
+    "Nyamira",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Bamboo",
+  "slug": "bamboo",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Mulberry sericulture",
+  "slug": "mulberry-sericulture",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Muguka",
+  "slug": "muguka",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [
+    "Embu"
+   ],
+   "Marginal": [
+    "Kirinyaga",
+    "Meru",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Gum arabic (Acacia senegal)",
+  "slug": "gum-arabic-acacia-senegal",
+  "category": "Gums & resins",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Turkana",
+    "Wajir",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Kajiado",
+    "Kitui",
+    "Tana River"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Gum talha (yellow acacia, A. seyal)",
+  "slug": "gum-talha-yellow-acacia-a-seyal",
+  "category": "Gums & resins",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Garissa",
+    "Isiolo",
+    "Kajiado",
+    "Kitui",
+    "Laikipia",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Homa Bay",
+    "Kisumu",
+    "Machakos",
+    "Makueni",
+    "Mandera",
+    "Narok",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Myrrh (Commiphora)",
+  "slug": "myrrh-commiphora",
+  "category": "Gums & resins",
+  "counties": {
+   "Suitable": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Turkana",
+    "Wajir"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Kitui",
+    "Tana River",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Frankincense (Boswellia)",
+  "slug": "frankincense-boswellia",
+  "category": "Gums & resins",
+  "counties": {
+   "Suitable": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Wajir"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Kitui",
+    "Tana River",
+    "Turkana"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cut flowers (general)",
+  "slug": "cut-flowers-general",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Kericho",
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Kirinyaga",
+    "Muranga",
+    "Narok"
+   ],
+   "Irrigation only": [
+    "Kajiado",
+    "Machakos"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Roses",
+  "slug": "roses",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Kericho",
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Narok",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kirinyaga",
+    "Kisii",
+    "Muranga",
+    "Nairobi",
+    "Nandi",
+    "Nyamira",
+    "Tharaka Nithi",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Kajiado",
+    "Machakos"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Carnations",
+  "slug": "carnations",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kirinyaga",
+    "Kisii",
+    "Muranga",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Chrysanthemums",
+  "slug": "chrysanthemums",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Kirinyaga",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kisii",
+    "Laikipia",
+    "Machakos",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Alstroemeria",
+  "slug": "alstroemeria",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri",
+    "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kirinyaga",
+    "Kisii",
+    "Muranga",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Gypsophila",
+  "slug": "gypsophila",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Nyandarua",
+    "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kirinyaga",
+    "Kisii",
+    "Muranga",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Kajiado",
+    "Machakos"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Hypericum",
+  "slug": "hypericum",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kirinyaga",
+    "Kisii",
+    "Muranga",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Summer flowers",
+  "slug": "summer-flowers",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kisii",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [
+    "Kajiado"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Lilies & bulbs",
+  "slug": "lilies--bulbs",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Proteas",
+  "slug": "proteas",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Laikipia",
+    "Meru",
+    "Nakuru",
+    "Nyandarua",
+    "Nyeri",
+    "Uasin Gishu"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Tuberose",
+  "slug": "tuberose",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kwale",
+    "Machakos",
+    "Makueni",
+    "Muranga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cut foliage",
+  "slug": "cut-foliage",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nyeri"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Kakamega",
+    "Kericho",
+    "Kisii",
+    "Laikipia",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Flower cuttings young plants",
+  "slug": "flower-cuttings-young-plants",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru"
+   ],
+   "Marginal": [
+    "Kajiado",
+    "Nyeri"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Potted & indoor foliage",
+  "slug": "potted--indoor-foliage",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Embu",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kwale",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Laikipia",
+    "Lamu",
+    "Makueni",
+    "Migori",
+    "Mombasa",
+    "Nairobi",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Orchids",
+  "slug": "orchids",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [],
+   "Irrigation only": [],
+   "Controlled environment": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Garissa",
+    "Homa Bay",
+    "Isiolo",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Mandera",
+    "Marsabit",
+    "Meru",
+    "Migori",
+    "Mombasa",
+    "Muranga",
+    "Nairobi",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Samburu",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Turkana",
+    "Uasin Gishu",
+    "Vihiga",
+    "Wajir",
+    "West Pokot"
+   ]
+  }
+ },
+ {
+  "crop": "Succulents & cacti",
+  "slug": "succulents--cacti",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Kajiado",
+    "Kitui",
+    "Laikipia",
+    "Machakos",
+    "Makueni"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Garissa",
+    "Homa Bay",
+    "Isiolo",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kwale",
+    "Lamu",
+    "Mandera",
+    "Marsabit",
+    "Meru",
+    "Migori",
+    "Mombasa",
+    "Muranga",
+    "Nairobi",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Samburu",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Turkana",
+    "Uasin Gishu",
+    "Vihiga",
+    "Wajir",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Ornamental nursery landscaping",
+  "slug": "ornamental-nursery-landscaping",
+  "category": "Floriculture & ornamentals",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Mombasa",
+    "Nairobi",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Napier grass",
+  "slug": "napier-grass",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Mombasa",
+    "Nairobi"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Brachiaria",
+  "slug": "brachiaria",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Mombasa",
+    "Nairobi",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Rhodes grass",
+  "slug": "rhodes-grass",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Mombasa",
+    "Nairobi",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Lucerne",
+  "slug": "lucerne",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [
+    "Garissa",
+    "Isiolo",
+    "Mandera",
+    "Marsabit",
+    "Samburu",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Desmodium",
+  "slug": "desmodium",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Laikipia",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Leucaena",
+  "slug": "leucaena",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Garissa",
+    "Isiolo",
+    "Kericho",
+    "Kiambu",
+    "Kisii",
+    "Mandera",
+    "Marsabit",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Samburu",
+    "Tana River",
+    "Trans Nzoia",
+    "Turkana",
+    "Uasin Gishu",
+    "Wajir",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Gliricidia",
+  "slug": "gliricidia",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Embu",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kirinyaga",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Siaya",
+    "Taita Taveta",
+    "Tharaka Nithi",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Kericho",
+    "Kiambu",
+    "Kisii",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Calliandra",
+  "slug": "calliandra",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Siaya",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Kikuyu grass",
+  "slug": "kikuyu-grass",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Neem",
+  "slug": "neem",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Garissa",
+    "Homa Bay",
+    "Isiolo",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Mandera",
+    "Mombasa",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River",
+    "Turkana",
+    "Wajir"
+   ],
+   "Marginal": [
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kajiado",
+    "Kirinyaga",
+    "Marsabit",
+    "Meru",
+    "Migori",
+    "Nairobi",
+    "Samburu",
+    "Tharaka Nithi",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Melia volkensii",
+  "slug": "melia-volkensii",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Embu",
+    "Kajiado",
+    "Kilifi",
+    "Kitui",
+    "Machakos",
+    "Makueni",
+    "Meru",
+    "Taita Taveta",
+    "Tana River",
+    "Tharaka Nithi"
+   ],
+   "Marginal": [
+    "Elgeyo Marakwet",
+    "Garissa",
+    "Isiolo",
+    "Kwale",
+    "Laikipia",
+    "Lamu",
+    "Marsabit",
+    "Samburu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Grevillea",
+  "slug": "grevillea",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Bungoma",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Busia",
+    "Homa Bay",
+    "Kajiado",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Migori",
+    "Siaya",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Eucalyptus",
+  "slug": "eucalyptus",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Bungoma",
+    "Busia",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Homa Bay",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Kisumu",
+    "Laikipia",
+    "Machakos",
+    "Meru",
+    "Migori",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Siaya",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "Vihiga",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Kajiado",
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Makueni",
+    "Taita Taveta"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Prunus africana",
+  "slug": "prunus-africana",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kakamega",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Baobab",
+  "slug": "baobab",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Kilifi",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Makueni",
+    "Taita Taveta",
+    "Tana River"
+   ],
+   "Marginal": [
+    "Embu",
+    "Garissa",
+    "Kajiado",
+    "Machakos",
+    "Meru",
+    "Mombasa",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Casuarina",
+  "slug": "casuarina",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Kilifi",
+    "Kwale",
+    "Lamu",
+    "Mombasa"
+   ],
+   "Marginal": [
+    "Homa Bay",
+    "Kisumu",
+    "Machakos",
+    "Makueni",
+    "Tana River"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cypress",
+  "slug": "cypress",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Kakamega",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Pine",
+  "slug": "pine",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Kakamega",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Croton megalocarpus",
+  "slug": "croton-megalocarpus",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kajiado",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Laikipia",
+    "Machakos",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Kitui",
+    "Makueni",
+    "Nyandarua",
+    "Samburu",
+    "Taita Taveta",
+    "West Pokot"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Tamarind",
+  "slug": "tamarind",
+  "category": "Trees & agroforestry",
+  "counties": {
+   "Suitable": [
+    "Baringo",
+    "Homa Bay",
+    "Kilifi",
+    "Kisumu",
+    "Kitui",
+    "Kwale",
+    "Lamu",
+    "Machakos",
+    "Makueni",
+    "Siaya",
+    "Taita Taveta",
+    "Tana River"
+   ],
+   "Marginal": [
+    "Busia",
+    "Embu",
+    "Garissa",
+    "Isiolo",
+    "Meru",
+    "Migori",
+    "Mombasa",
+    "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ }
+]
