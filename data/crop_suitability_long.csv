@@ -199,7 +199,7 @@ Bomet,Pine,Trees & agroforestry,S,Suitable
 Bomet,Croton megalocarpus,Trees & agroforestry,S,Suitable
 Bungoma,Maize,Cereals & grains,S,Suitable
 Bungoma,Sorghum,Cereals & grains,M,Marginal
-Bungoma,Millet,Cereals & grains,M,Marginal
+Bungoma,Millet,Cereals & grains,S,Suitable
 Bungoma,Sweet corn baby corn,Cereals & grains,S,Suitable
 Bungoma,Amaranth grain,Cereals & grains,S,Suitable
 Bungoma,Beans,Pulses & legumes,S,Suitable
@@ -245,6 +245,7 @@ Bungoma,Passion fruit,Fruits,S,Suitable
 Bungoma,Guava,Fruits,S,Suitable
 Bungoma,Jackfruit,Fruits,M,Marginal
 Bungoma,Cape gooseberry,Fruits,M,Marginal
+Bungoma,Macadamia,Nuts,M,Marginal
 Bungoma,Basil,Herbs & spices,S,Suitable
 Bungoma,Coriander (dhania),Herbs & spices,S,Suitable
 Bungoma,Mint,Herbs & spices,S,Suitable
@@ -983,7 +984,7 @@ Kajiado,Baobab,Trees & agroforestry,M,Marginal
 Kajiado,Croton megalocarpus,Trees & agroforestry,S,Suitable
 Kakamega,Maize,Cereals & grains,S,Suitable
 Kakamega,Sorghum,Cereals & grains,M,Marginal
-Kakamega,Millet,Cereals & grains,M,Marginal
+Kakamega,Millet,Cereals & grains,S,Suitable
 Kakamega,Rice,Cereals & grains,I,Irrigation only
 Kakamega,Sweet corn baby corn,Cereals & grains,S,Suitable
 Kakamega,Amaranth grain,Cereals & grains,S,Suitable
@@ -1024,6 +1025,7 @@ Kakamega,Turnip,Vegetables,M,Marginal
 Kakamega,Swiss chard,Vegetables,M,Marginal
 Kakamega,Spring onions,Vegetables,S,Suitable
 Kakamega,Avocado,Fruits,M,Marginal
+Kakamega,Mango,Fruits,M,Marginal
 Kakamega,Banana,Fruits,S,Suitable
 Kakamega,Pawpaw,Fruits,S,Suitable
 Kakamega,Passion fruit,Fruits,S,Suitable
@@ -1031,6 +1033,7 @@ Kakamega,Guava,Fruits,S,Suitable
 Kakamega,Jackfruit,Fruits,M,Marginal
 Kakamega,Cape gooseberry,Fruits,M,Marginal
 Kakamega,Soursop,Fruits,M,Marginal
+Kakamega,Macadamia,Nuts,M,Marginal
 Kakamega,Basil,Herbs & spices,S,Suitable
 Kakamega,Coriander (dhania),Herbs & spices,S,Suitable
 Kakamega,Mint,Herbs & spices,S,Suitable
@@ -1601,6 +1604,7 @@ Kisii,Tree tomato,Fruits,M,Marginal
 Kisii,Guava,Fruits,S,Suitable
 Kisii,Cape gooseberry,Fruits,S,Suitable
 Kisii,Kiwi,Fruits,M,Marginal
+Kisii,Macadamia,Nuts,M,Marginal
 Kisii,Basil,Herbs & spices,S,Suitable
 Kisii,Coriander (dhania),Herbs & spices,S,Suitable
 Kisii,Mint,Herbs & spices,S,Suitable
@@ -3407,6 +3411,7 @@ Nyamira,Passion fruit,Fruits,S,Suitable
 Nyamira,Tree tomato,Fruits,M,Marginal
 Nyamira,Guava,Fruits,S,Suitable
 Nyamira,Cape gooseberry,Fruits,S,Suitable
+Nyamira,Macadamia,Nuts,M,Marginal
 Nyamira,Basil,Herbs & spices,S,Suitable
 Nyamira,Coriander (dhania),Herbs & spices,S,Suitable
 Nyamira,Mint,Herbs & spices,S,Suitable
@@ -4440,6 +4445,7 @@ Uasin Gishu,Pine,Trees & agroforestry,S,Suitable
 Uasin Gishu,Croton megalocarpus,Trees & agroforestry,S,Suitable
 Vihiga,Maize,Cereals & grains,S,Suitable
 Vihiga,Sorghum,Cereals & grains,M,Marginal
+Vihiga,Millet,Cereals & grains,S,Suitable
 Vihiga,Sweet corn baby corn,Cereals & grains,S,Suitable
 Vihiga,Amaranth grain,Cereals & grains,S,Suitable
 Vihiga,Beans,Pulses & legumes,S,Suitable
@@ -4448,12 +4454,15 @@ Vihiga,Butter beans (lima),Pulses & legumes,M,Marginal
 Vihiga,Soya,Oil crops,S,Suitable
 Vihiga,Groundnuts,Oil crops,M,Marginal
 Vihiga,Sunflower,Oil crops,S,Suitable
+Vihiga,Oil palm,Oil crops,M,Marginal
 Vihiga,Sacha inchi,Oil crops,M,Marginal
 Vihiga,Cassava,Roots & tubers,S,Suitable
 Vihiga,Sweet potato,Roots & tubers,S,Suitable
 Vihiga,Arrowroots,Roots & tubers,S,Suitable
 Vihiga,Yams,Roots & tubers,M,Marginal
 Vihiga,Carrots,Vegetables,M,Marginal
+Vihiga,French beans,Vegetables,M,Marginal
+Vihiga,Chillies,Vegetables,M,Marginal
 Vihiga,Tomatoes,Vegetables,S,Suitable
 Vihiga,Onions,Vegetables,S,Suitable
 Vihiga,Cabbages kale,Vegetables,S,Suitable
@@ -4477,11 +4486,13 @@ Vihiga,Turnip,Vegetables,M,Marginal
 Vihiga,Swiss chard,Vegetables,M,Marginal
 Vihiga,Spring onions,Vegetables,S,Suitable
 Vihiga,Avocado,Fruits,S,Suitable
+Vihiga,Mango,Fruits,M,Marginal
 Vihiga,Banana,Fruits,S,Suitable
 Vihiga,Pawpaw,Fruits,S,Suitable
 Vihiga,Passion fruit,Fruits,S,Suitable
 Vihiga,Guava,Fruits,S,Suitable
 Vihiga,Cape gooseberry,Fruits,M,Marginal
+Vihiga,Macadamia,Nuts,M,Marginal
 Vihiga,Basil,Herbs & spices,S,Suitable
 Vihiga,Coriander (dhania),Herbs & spices,S,Suitable
 Vihiga,Mint,Herbs & spices,S,Suitable
@@ -4492,6 +4503,7 @@ Vihiga,Thyme,Herbs & spices,M,Marginal
 Vihiga,Lemongrass,Herbs & spices,S,Suitable
 Vihiga,Ginger,Herbs & spices,M,Marginal
 Vihiga,Turmeric,Herbs & spices,M,Marginal
+Vihiga,Vanilla,Herbs & spices,M,Marginal
 Vihiga,Cardamom,Herbs & spices,M,Marginal
 Vihiga,Oregano,Herbs & spices,M,Marginal
 Vihiga,Sage,Herbs & spices,M,Marginal
@@ -4504,6 +4516,7 @@ Vihiga,Mushrooms oyster,Mushrooms,C,Controlled environment
 Vihiga,Mushrooms button,Mushrooms,C,Controlled environment
 Vihiga,Tea,Industrial & cash crops,S,Suitable
 Vihiga,Coffee,Industrial & cash crops,M,Marginal
+Vihiga,Sugarcane,Industrial & cash crops,M,Marginal
 Vihiga,Stevia,Industrial & cash crops,M,Marginal
 Vihiga,Bamboo,Industrial & cash crops,M,Marginal
 Vihiga,Mulberry sericulture,Industrial & cash crops,M,Marginal

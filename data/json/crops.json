@@ -114,20 +114,21 @@
   "counties": {
    "Suitable": [
     "Baringo",
+    "Bungoma",
     "Busia",
     "Elgeyo Marakwet",
     "Embu",
     "Homa Bay",
+    "Kakamega",
     "Kitui",
     "Machakos",
     "Makueni",
     "Meru",
     "Siaya",
-    "Tharaka Nithi"
+    "Tharaka Nithi",
+    "Vihiga"
    ],
    "Marginal": [
-    "Bungoma",
-    "Kakamega",
     "Kisumu",
     "Nakuru",
     "West Pokot"
@@ -987,7 +988,8 @@
     "Kwale",
     "Lamu",
     "Siaya",
-    "Tharaka Nithi"
+    "Tharaka Nithi",
+    "Vihiga"
    ],
    "Irrigation only": [],
    "Controlled environment": []
@@ -1409,7 +1411,8 @@
     "Makueni",
     "Tharaka Nithi",
     "Trans Nzoia",
-    "Uasin Gishu"
+    "Uasin Gishu",
+    "Vihiga"
    ],
    "Irrigation only": [
     "Baringo",
@@ -1446,7 +1449,8 @@
     "Kirinyaga",
     "Muranga",
     "Taita Taveta",
-    "Tharaka Nithi"
+    "Tharaka Nithi",
+    "Vihiga"
    ],
    "Irrigation only": [
     "Baringo",
@@ -2989,12 +2993,14 @@
    "Marginal": [
     "Baringo",
     "Homa Bay",
+    "Kakamega",
     "Kiambu",
     "Kirinyaga",
     "Meru",
     "Migori",
     "Mombasa",
     "Tharaka Nithi",
+    "Vihiga",
     "West Pokot"
    ],
    "Irrigation only": [
@@ -3821,7 +3827,13 @@
     "Nyeri",
     "Tharaka Nithi"
    ],
-   "Marginal": [],
+   "Marginal": [
+    "Bungoma",
+    "Kakamega",
+    "Kisii",
+    "Nyamira",
+    "Vihiga"
+   ],
    "Irrigation only": [],
    "Controlled environment": []
   }
@@ -4457,7 +4469,8 @@
     "Kakamega",
     "Kilifi",
     "Kwale",
-    "Lamu"
+    "Lamu",
+    "Vihiga"
    ],
    "Irrigation only": [],
    "Controlled environment": []
@@ -5298,7 +5311,8 @@
     "Busia",
     "Kisii",
     "Siaya",
-    "Trans Nzoia"
+    "Trans Nzoia",
+    "Vihiga"
    ],
    "Irrigation only": [],
    "Controlled environment": []

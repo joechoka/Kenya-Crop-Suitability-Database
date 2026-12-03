@@ -1,7 +1,7 @@
 crop,category,suitable,marginal,irrigation_only,controlled_env,counties_suitable
 Maize,Cereals & grains,35,5,6,0,Bomet; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Siaya; Taita Taveta; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
 Sorghum,Cereals & grains,15,16,3,0,Baringo; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kisumu; Kitui; Machakos; Makueni; Meru; Migori; Siaya; Taita Taveta; Tana River; Tharaka Nithi
-Millet,Cereals & grains,11,5,0,0,Baringo; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kitui; Machakos; Makueni; Meru; Siaya; Tharaka Nithi
+Millet,Cereals & grains,14,3,0,0,Baringo; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kakamega; Kitui; Machakos; Makueni; Meru; Siaya; Tharaka Nithi; Vihiga
 Rice,Cereals & grains,2,1,12,0,Kirinyaga; Kisumu
 Wheat,Cereals & grains,7,4,0,0,Elgeyo Marakwet; Laikipia; Nakuru; Narok; Nyandarua; Trans Nzoia; Uasin Gishu
 Barley,Cereals & grains,7,1,0,0,Elgeyo Marakwet; Laikipia; Nakuru; Narok; Nyandarua; Trans Nzoia; Uasin Gishu
@@ -28,7 +28,7 @@ Groundnuts,Oil crops,8,6,0,0,Bungoma; Busia; Elgeyo Marakwet; Homa Bay; Kakamega
 Sunflower,Oil crops,13,16,1,0,Bungoma; Busia; Embu; Homa Bay; Kakamega; Kisumu; Meru; Migori; Nakuru; Siaya; Trans Nzoia; Uasin Gishu; Vihiga
 Simsim,Oil crops,4,8,1,0,Busia; Kilifi; Kwale; Lamu
 Canola,Oil crops,4,2,0,0,Nakuru; Narok; Nyandarua; Uasin Gishu
-Oil palm,Oil crops,1,9,0,0,Busia
+Oil palm,Oil crops,1,10,0,0,Busia
 Coconut,Oil crops,3,1,0,0,Kilifi; Kwale; Lamu
 Moringa,Oil crops,14,10,3,0,Baringo; Busia; Homa Bay; Kilifi; Kisumu; Kitui; Kwale; Lamu; Machakos; Makueni; Migori; Siaya; Taita Taveta; Tana River
 Castor,Oil crops,10,10,0,0,Baringo; Busia; Homa Bay; Kilifi; Kitui; Kwale; Machakos; Makueni; Siaya; Taita Taveta
@@ -43,8 +43,8 @@ Irish potato,Roots & tubers,14,6,0,0,Bomet; Elgeyo Marakwet; Kericho; Kiambu; La
 Arrowroots,Roots & tubers,10,7,0,0,Embu; Kakamega; Kiambu; Kirinyaga; Kisii; Meru; Muranga; Nyamira; Nyeri; Vihiga
 Yams,Roots & tubers,0,11,0,0,
 Carrots,Vegetables,19,6,1,0,Bomet; Elgeyo Marakwet; Embu; Kericho; Kiambu; Kirinyaga; Kisii; Laikipia; Meru; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Trans Nzoia; Uasin Gishu; West Pokot
-French beans,Vegetables,8,5,4,0,Embu; Kiambu; Kirinyaga; Machakos; Meru; Muranga; Nakuru; Nyeri
-Chillies,Vegetables,13,6,4,0,Busia; Embu; Homa Bay; Kilifi; Kisumu; Kitui; Kwale; Lamu; Machakos; Makueni; Meru; Migori; Siaya
+French beans,Vegetables,8,6,4,0,Embu; Kiambu; Kirinyaga; Machakos; Meru; Muranga; Nakuru; Nyeri
+Chillies,Vegetables,13,7,4,0,Busia; Embu; Homa Bay; Kilifi; Kisumu; Kitui; Kwale; Lamu; Machakos; Makueni; Meru; Migori; Siaya
 Tomatoes,Vegetables,36,3,8,0,Baringo; Bomet; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyeri; Siaya; Taita Taveta; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
 Onions,Vegetables,34,4,8,0,Baringo; Bomet; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Muranga; Nakuru; Nandi; Narok; Nyeri; Siaya; Taita Taveta; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
 Cabbages kale,Vegetables,34,5,8,0,Baringo; Bomet; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kajiado; Kakamega; Kericho; Kiambu; Kirinyaga; Kisii; Kisumu; Kitui; Laikipia; Machakos; Makueni; Meru; Migori; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Siaya; Taita Taveta; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
@@ -72,7 +72,7 @@ Rhubarb,Vegetables,5,15,0,0,Kiambu; Meru; Nakuru; Nyandarua; Nyeri
 Brussels sprouts,Vegetables,5,15,0,0,Kiambu; Meru; Nakuru; Nyandarua; Nyeri
 Spring onions,Vegetables,37,2,8,0,Baringo; Bomet; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Siaya; Taita Taveta; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
 Avocado,Fruits,13,12,0,0,Embu; Kericho; Kiambu; Kirinyaga; Kisii; Meru; Muranga; Nandi; Nyamira; Nyeri; Tharaka Nithi; Trans Nzoia; Vihiga
-Mango,Fruits,9,9,4,0,Elgeyo Marakwet; Embu; Kilifi; Kitui; Kwale; Lamu; Machakos; Makueni; Muranga
+Mango,Fruits,9,11,4,0,Elgeyo Marakwet; Embu; Kilifi; Kitui; Kwale; Lamu; Machakos; Makueni; Muranga
 Banana,Fruits,13,8,4,0,Bungoma; Embu; Kakamega; Kiambu; Kirinyaga; Kisii; Meru; Migori; Muranga; Nyamira; Nyeri; Tharaka Nithi; Vihiga
 Pineapple,Fruits,3,1,0,0,Kiambu; Kilifi; Muranga
 Apple,Fruits,0,16,0,0,
@@ -101,7 +101,7 @@ Figs,Fruits,0,12,0,0,
 Kiwi,Fruits,0,8,0,0,
 Sweet melon,Fruits,6,8,6,0,Kilifi; Kitui; Kwale; Lamu; Machakos; Makueni
 Lychee,Fruits,0,8,0,0,
-Macadamia,Nuts,7,0,0,0,Embu; Kiambu; Kirinyaga; Meru; Muranga; Nyeri; Tharaka Nithi
+Macadamia,Nuts,7,5,0,0,Embu; Kiambu; Kirinyaga; Meru; Muranga; Nyeri; Tharaka Nithi
 Cashew,Nuts,3,1,0,0,Kilifi; Kwale; Lamu
 Pecan,Nuts,0,10,0,0,
 Basil,Herbs & spices,37,2,8,0,Baringo; Bomet; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Siaya; Taita Taveta; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
@@ -117,7 +117,7 @@ Turmeric,Herbs & spices,0,13,0,0,
 Black pepper,Herbs & spices,0,3,0,0,
 Cloves,Herbs & spices,0,3,0,0,
 Cinnamon,Herbs & spices,0,3,0,0,
-Vanilla,Herbs & spices,0,4,0,0,
+Vanilla,Herbs & spices,0,5,0,0,
 Cardamom,Herbs & spices,0,4,0,0,
 Paprika,Herbs & spices,7,4,3,0,Embu; Kirinyaga; Kitui; Laikipia; Machakos; Makueni; Meru
 Bird's eye chilli,Herbs & spices,3,9,2,0,Kilifi; Kwale; Lamu
@@ -140,7 +140,7 @@ Mushrooms oyster,Mushrooms,0,0,0,47,
 Mushrooms button,Mushrooms,0,0,0,47,
 Tea,Industrial & cash crops,14,2,0,0,Bomet; Embu; Kakamega; Kericho; Kiambu; Kirinyaga; Kisii; Meru; Muranga; Nandi; Nyamira; Nyeri; Tharaka Nithi; Vihiga
 Coffee,Industrial & cash crops,12,8,0,0,Bungoma; Embu; Kiambu; Kirinyaga; Kisii; Meru; Muranga; Nandi; Nyamira; Nyeri; Tharaka Nithi; Trans Nzoia
-Sugarcane,Industrial & cash crops,8,5,0,0,Bungoma; Homa Bay; Kakamega; Kericho; Kisumu; Kwale; Migori; Nandi
+Sugarcane,Industrial & cash crops,8,6,0,0,Bungoma; Homa Bay; Kakamega; Kericho; Kisumu; Kwale; Migori; Nandi
 Cotton,Industrial & cash crops,6,10,1,0,Busia; Homa Bay; Kisumu; Kitui; Lamu; Siaya
 Sisal,Industrial & cash crops,7,13,0,0,Baringo; Kilifi; Kitui; Kwale; Machakos; Makueni; Taita Taveta
 Pyrethrum,Industrial & cash crops,5,11,0,0,Kisii; Nakuru; Narok; Nyamira; Nyandarua
