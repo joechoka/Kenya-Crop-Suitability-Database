@@ -1,2 +1,50 @@
-# Kenya-Crop-Suitability-Database
-A geospatial database mapping crop distribution and suitability across Kenya's regions. Data and tools for mapping crop suitability across Kenya — matching crops to regions based on soil, climate, and agro-ecological conditions.
+# Kenya Crop Suitability Database
+
+A county-level reference dataset for Kenya's 47 counties that brings together two things:
+
+1. **County Aggregation and Industrial Parks (CAIPs):** where each park is (or is planned), its priority value chains and its status.
+2. **Crop suitability:** a rating of 191 crops, trees and ornamental plants for every county, grouped into 15 categories, based on agro-ecological zones (AEZ).
+
+It is built to support agribusiness planning, value-chain targeting and agricultural credit decisions, such as choosing where an aggregation centre, a processor or a credit guarantee product is likely to find a reliable supply base.
+
+## What is in the repository
+
+| File | What it holds |
+|---|---|
+| `data/caip_sites.csv` | One row per county: CAIP ward and site, value chains, status notes, AEZ zones and potential, AFA edible oil project coverage, nearest KALRO centre, sources |
+| `data/crop_suitability_matrix.csv` | Counties × 191 crops, one rating code per cell (wide format, for spreadsheets) |
+| `data/crop_suitability_long.csv` | The same ratings as one row per county and crop, with category and rating label (long format, for analysis and dashboards) |
+| `data/crop_list.csv` | Each crop with its category, the number of counties per rating, and the counties rated suitable |
+| `data/raw/caips_master.csv` | The master file the others are generated from |
+| `scripts/export_data.py` | Regenerates the four data files from the master file |
+| `docs/legend_and_sources.md` | Rating codes, AEZ codes, method and sources |
+
+## Rating codes
+
+| Code | Meaning |
+|---|---|
+| **S** | Suitable: rain-fed production fits the county's main agro-ecological zones |
+| **M** | Marginal, or suited only to some zones or pockets of the county |
+| **I** | Irrigation only |
+| **C** | Controlled environment (greenhouse or growing house), possible in any county |
+| blank | Not suited |
+
+## Crop categories
+
+Cereals & grains · Pulses & legumes · Oil crops · Roots & tubers · Vegetables · Fruits · Nuts · Herbs & spices · Essential oils & medicinal · Mushrooms · Industrial & cash crops · Gums & resins · Floriculture & ornamentals · Fodder & pasture · Trees & agroforestry
+
+## Important: how to use the ratings
+
+The crop ratings are a **first screen**, compiled from the standard Jaetzold agro-ecological zoning together with KALRO and AFA guidance. They are not field survey data. Before any investment, lending or programme decision, verify them against the County Climate Risk Profiles, county CIDPs and local extension advice.
+
+The CAIP site details come from the Ministry of Investments, Trade and Industry's March 2026 progress report, county government publications and news reports, cited row by row in `caip_sites.csv`. As of December 2025, 13 counties had not started their CAIPs; their rows say so.
+
+## Regenerating the data files
+
+```bash
+python3 scripts/export_data.py
+```
+
+## Author
+
+Jackson Opati Echoka, agribusiness finance and risk specialist.
