@@ -82,7 +82,7 @@ Baringo,Frankincense (Boswellia),Gums & resins,M,Marginal
 Baringo,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Baringo,Orchids,Floriculture & ornamentals,C,Controlled environment
 Baringo,Succulents & cacti,Floriculture & ornamentals,S,Suitable
-Baringo,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Baringo,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Baringo,Napier grass,Fodder & pasture,S,Suitable
 Baringo,Brachiaria,Fodder & pasture,S,Suitable
 Baringo,Rhodes grass,Fodder & pasture,S,Suitable
@@ -181,7 +181,7 @@ Bomet,Cut foliage,Floriculture & ornamentals,M,Marginal
 Bomet,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Bomet,Orchids,Floriculture & ornamentals,C,Controlled environment
 Bomet,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Bomet,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Bomet,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Bomet,Napier grass,Fodder & pasture,S,Suitable
 Bomet,Brachiaria,Fodder & pasture,S,Suitable
 Bomet,Rhodes grass,Fodder & pasture,S,Suitable
@@ -277,7 +277,7 @@ Bungoma,Cut foliage,Floriculture & ornamentals,M,Marginal
 Bungoma,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Bungoma,Orchids,Floriculture & ornamentals,C,Controlled environment
 Bungoma,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Bungoma,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Bungoma,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Bungoma,Napier grass,Fodder & pasture,S,Suitable
 Bungoma,Brachiaria,Fodder & pasture,S,Suitable
 Bungoma,Rhodes grass,Fodder & pasture,S,Suitable
@@ -375,7 +375,7 @@ Busia,Cocoa,Industrial & cash crops,M,Marginal
 Busia,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Busia,Orchids,Floriculture & ornamentals,C,Controlled environment
 Busia,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Busia,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Busia,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Busia,Napier grass,Fodder & pasture,S,Suitable
 Busia,Brachiaria,Fodder & pasture,S,Suitable
 Busia,Rhodes grass,Fodder & pasture,S,Suitable
@@ -488,7 +488,7 @@ Elgeyo Marakwet,Cut foliage,Floriculture & ornamentals,M,Marginal
 Elgeyo Marakwet,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Elgeyo Marakwet,Orchids,Floriculture & ornamentals,C,Controlled environment
 Elgeyo Marakwet,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Elgeyo Marakwet,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Elgeyo Marakwet,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Elgeyo Marakwet,Napier grass,Fodder & pasture,S,Suitable
 Elgeyo Marakwet,Brachiaria,Fodder & pasture,S,Suitable
 Elgeyo Marakwet,Rhodes grass,Fodder & pasture,S,Suitable
@@ -620,11 +620,11 @@ Embu,Gypsophila,Floriculture & ornamentals,M,Marginal
 Embu,Hypericum,Floriculture & ornamentals,M,Marginal
 Embu,Summer flowers,Floriculture & ornamentals,S,Suitable
 Embu,Cut foliage,Floriculture & ornamentals,S,Suitable
-Embu,Flower cuttings young plants,Floriculture & ornamentals,S,Suitable
+Embu,Flower cuttings & young plants,Floriculture & ornamentals,S,Suitable
 Embu,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Embu,Orchids,Floriculture & ornamentals,C,Controlled environment
 Embu,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Embu,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Embu,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Embu,Napier grass,Fodder & pasture,S,Suitable
 Embu,Brachiaria,Fodder & pasture,S,Suitable
 Embu,Rhodes grass,Fodder & pasture,S,Suitable
@@ -710,7 +710,7 @@ Garissa,Myrrh (Commiphora),Gums & resins,S,Suitable
 Garissa,Frankincense (Boswellia),Gums & resins,S,Suitable
 Garissa,Orchids,Floriculture & ornamentals,C,Controlled environment
 Garissa,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Garissa,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Garissa,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Garissa,Napier grass,Fodder & pasture,I,Irrigation only
 Garissa,Brachiaria,Fodder & pasture,M,Marginal
 Garissa,Rhodes grass,Fodder & pasture,M,Marginal
@@ -803,7 +803,7 @@ Homa Bay,"Gum talha (yellow acacia, A. seyal)",Gums & resins,M,Marginal
 Homa Bay,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Homa Bay,Orchids,Floriculture & ornamentals,C,Controlled environment
 Homa Bay,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Homa Bay,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Homa Bay,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Homa Bay,Napier grass,Fodder & pasture,S,Suitable
 Homa Bay,Brachiaria,Fodder & pasture,S,Suitable
 Homa Bay,Rhodes grass,Fodder & pasture,S,Suitable
@@ -877,7 +877,7 @@ Isiolo,Myrrh (Commiphora),Gums & resins,S,Suitable
 Isiolo,Frankincense (Boswellia),Gums & resins,S,Suitable
 Isiolo,Orchids,Floriculture & ornamentals,C,Controlled environment
 Isiolo,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Isiolo,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Isiolo,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Isiolo,Napier grass,Fodder & pasture,I,Irrigation only
 Isiolo,Brachiaria,Fodder & pasture,M,Marginal
 Isiolo,Rhodes grass,Fodder & pasture,M,Marginal
@@ -962,11 +962,11 @@ Kajiado,Cut flowers (general),Floriculture & ornamentals,I,Irrigation only
 Kajiado,Roses,Floriculture & ornamentals,I,Irrigation only
 Kajiado,Gypsophila,Floriculture & ornamentals,I,Irrigation only
 Kajiado,Summer flowers,Floriculture & ornamentals,I,Irrigation only
-Kajiado,Flower cuttings young plants,Floriculture & ornamentals,M,Marginal
+Kajiado,Flower cuttings & young plants,Floriculture & ornamentals,M,Marginal
 Kajiado,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Kajiado,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kajiado,Succulents & cacti,Floriculture & ornamentals,S,Suitable
-Kajiado,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kajiado,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kajiado,Napier grass,Fodder & pasture,S,Suitable
 Kajiado,Brachiaria,Fodder & pasture,S,Suitable
 Kajiado,Rhodes grass,Fodder & pasture,S,Suitable
@@ -1068,7 +1068,7 @@ Kakamega,Cut foliage,Floriculture & ornamentals,M,Marginal
 Kakamega,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Kakamega,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kakamega,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Kakamega,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kakamega,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kakamega,Napier grass,Fodder & pasture,S,Suitable
 Kakamega,Brachiaria,Fodder & pasture,S,Suitable
 Kakamega,Rhodes grass,Fodder & pasture,S,Suitable
@@ -1176,7 +1176,7 @@ Kericho,Cut foliage,Floriculture & ornamentals,M,Marginal
 Kericho,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Kericho,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kericho,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Kericho,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kericho,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kericho,Napier grass,Fodder & pasture,S,Suitable
 Kericho,Brachiaria,Fodder & pasture,S,Suitable
 Kericho,Rhodes grass,Fodder & pasture,S,Suitable
@@ -1299,11 +1299,11 @@ Kiambu,Lilies & bulbs,Floriculture & ornamentals,M,Marginal
 Kiambu,Proteas,Floriculture & ornamentals,M,Marginal
 Kiambu,Tuberose,Floriculture & ornamentals,M,Marginal
 Kiambu,Cut foliage,Floriculture & ornamentals,S,Suitable
-Kiambu,Flower cuttings young plants,Floriculture & ornamentals,S,Suitable
+Kiambu,Flower cuttings & young plants,Floriculture & ornamentals,S,Suitable
 Kiambu,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Kiambu,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kiambu,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Kiambu,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kiambu,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kiambu,Napier grass,Fodder & pasture,S,Suitable
 Kiambu,Brachiaria,Fodder & pasture,S,Suitable
 Kiambu,Rhodes grass,Fodder & pasture,S,Suitable
@@ -1412,7 +1412,7 @@ Kilifi,Tuberose,Floriculture & ornamentals,M,Marginal
 Kilifi,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Kilifi,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kilifi,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Kilifi,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kilifi,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kilifi,Napier grass,Fodder & pasture,S,Suitable
 Kilifi,Brachiaria,Fodder & pasture,S,Suitable
 Kilifi,Rhodes grass,Fodder & pasture,S,Suitable
@@ -1533,11 +1533,11 @@ Kirinyaga,Hypericum,Floriculture & ornamentals,M,Marginal
 Kirinyaga,Summer flowers,Floriculture & ornamentals,S,Suitable
 Kirinyaga,Tuberose,Floriculture & ornamentals,M,Marginal
 Kirinyaga,Cut foliage,Floriculture & ornamentals,S,Suitable
-Kirinyaga,Flower cuttings young plants,Floriculture & ornamentals,S,Suitable
+Kirinyaga,Flower cuttings & young plants,Floriculture & ornamentals,S,Suitable
 Kirinyaga,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Kirinyaga,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kirinyaga,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Kirinyaga,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kirinyaga,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kirinyaga,Napier grass,Fodder & pasture,S,Suitable
 Kirinyaga,Brachiaria,Fodder & pasture,S,Suitable
 Kirinyaga,Rhodes grass,Fodder & pasture,S,Suitable
@@ -1646,7 +1646,7 @@ Kisii,Cut foliage,Floriculture & ornamentals,M,Marginal
 Kisii,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Kisii,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kisii,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Kisii,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kisii,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kisii,Napier grass,Fodder & pasture,S,Suitable
 Kisii,Brachiaria,Fodder & pasture,S,Suitable
 Kisii,Rhodes grass,Fodder & pasture,S,Suitable
@@ -1737,7 +1737,7 @@ Kisumu,"Gum talha (yellow acacia, A. seyal)",Gums & resins,M,Marginal
 Kisumu,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Kisumu,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kisumu,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Kisumu,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kisumu,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kisumu,Napier grass,Fodder & pasture,S,Suitable
 Kisumu,Brachiaria,Fodder & pasture,S,Suitable
 Kisumu,Rhodes grass,Fodder & pasture,S,Suitable
@@ -1839,7 +1839,7 @@ Kitui,Frankincense (Boswellia),Gums & resins,M,Marginal
 Kitui,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Kitui,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kitui,Succulents & cacti,Floriculture & ornamentals,S,Suitable
-Kitui,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kitui,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kitui,Napier grass,Fodder & pasture,S,Suitable
 Kitui,Brachiaria,Fodder & pasture,S,Suitable
 Kitui,Rhodes grass,Fodder & pasture,S,Suitable
@@ -1950,7 +1950,7 @@ Kwale,Tuberose,Floriculture & ornamentals,M,Marginal
 Kwale,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Kwale,Orchids,Floriculture & ornamentals,C,Controlled environment
 Kwale,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Kwale,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Kwale,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Kwale,Napier grass,Fodder & pasture,S,Suitable
 Kwale,Brachiaria,Fodder & pasture,S,Suitable
 Kwale,Rhodes grass,Fodder & pasture,S,Suitable
@@ -2071,11 +2071,11 @@ Laikipia,Summer flowers,Floriculture & ornamentals,S,Suitable
 Laikipia,Lilies & bulbs,Floriculture & ornamentals,M,Marginal
 Laikipia,Proteas,Floriculture & ornamentals,M,Marginal
 Laikipia,Cut foliage,Floriculture & ornamentals,M,Marginal
-Laikipia,Flower cuttings young plants,Floriculture & ornamentals,S,Suitable
+Laikipia,Flower cuttings & young plants,Floriculture & ornamentals,S,Suitable
 Laikipia,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Laikipia,Orchids,Floriculture & ornamentals,C,Controlled environment
 Laikipia,Succulents & cacti,Floriculture & ornamentals,S,Suitable
-Laikipia,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Laikipia,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Laikipia,Napier grass,Fodder & pasture,S,Suitable
 Laikipia,Brachiaria,Fodder & pasture,S,Suitable
 Laikipia,Rhodes grass,Fodder & pasture,S,Suitable
@@ -2173,7 +2173,7 @@ Lamu,Mulberry sericulture,Industrial & cash crops,M,Marginal
 Lamu,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Lamu,Orchids,Floriculture & ornamentals,C,Controlled environment
 Lamu,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Lamu,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Lamu,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Lamu,Napier grass,Fodder & pasture,S,Suitable
 Lamu,Brachiaria,Fodder & pasture,S,Suitable
 Lamu,Rhodes grass,Fodder & pasture,S,Suitable
@@ -2284,11 +2284,11 @@ Machakos,Chrysanthemums,Floriculture & ornamentals,M,Marginal
 Machakos,Gypsophila,Floriculture & ornamentals,I,Irrigation only
 Machakos,Summer flowers,Floriculture & ornamentals,S,Suitable
 Machakos,Tuberose,Floriculture & ornamentals,M,Marginal
-Machakos,Flower cuttings young plants,Floriculture & ornamentals,S,Suitable
+Machakos,Flower cuttings & young plants,Floriculture & ornamentals,S,Suitable
 Machakos,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Machakos,Orchids,Floriculture & ornamentals,C,Controlled environment
 Machakos,Succulents & cacti,Floriculture & ornamentals,S,Suitable
-Machakos,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Machakos,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Machakos,Napier grass,Fodder & pasture,S,Suitable
 Machakos,Brachiaria,Fodder & pasture,S,Suitable
 Machakos,Rhodes grass,Fodder & pasture,S,Suitable
@@ -2396,7 +2396,7 @@ Makueni,Tuberose,Floriculture & ornamentals,M,Marginal
 Makueni,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Makueni,Orchids,Floriculture & ornamentals,C,Controlled environment
 Makueni,Succulents & cacti,Floriculture & ornamentals,S,Suitable
-Makueni,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Makueni,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Makueni,Napier grass,Fodder & pasture,S,Suitable
 Makueni,Brachiaria,Fodder & pasture,S,Suitable
 Makueni,Rhodes grass,Fodder & pasture,S,Suitable
@@ -2466,7 +2466,7 @@ Mandera,Myrrh (Commiphora),Gums & resins,S,Suitable
 Mandera,Frankincense (Boswellia),Gums & resins,S,Suitable
 Mandera,Orchids,Floriculture & ornamentals,C,Controlled environment
 Mandera,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Mandera,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Mandera,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Mandera,Napier grass,Fodder & pasture,I,Irrigation only
 Mandera,Brachiaria,Fodder & pasture,M,Marginal
 Mandera,Rhodes grass,Fodder & pasture,M,Marginal
@@ -2525,7 +2525,7 @@ Marsabit,Myrrh (Commiphora),Gums & resins,S,Suitable
 Marsabit,Frankincense (Boswellia),Gums & resins,S,Suitable
 Marsabit,Orchids,Floriculture & ornamentals,C,Controlled environment
 Marsabit,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Marsabit,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Marsabit,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Marsabit,Napier grass,Fodder & pasture,I,Irrigation only
 Marsabit,Brachiaria,Fodder & pasture,M,Marginal
 Marsabit,Rhodes grass,Fodder & pasture,M,Marginal
@@ -2665,11 +2665,11 @@ Meru,Summer flowers,Floriculture & ornamentals,S,Suitable
 Meru,Lilies & bulbs,Floriculture & ornamentals,M,Marginal
 Meru,Proteas,Floriculture & ornamentals,M,Marginal
 Meru,Cut foliage,Floriculture & ornamentals,S,Suitable
-Meru,Flower cuttings young plants,Floriculture & ornamentals,S,Suitable
+Meru,Flower cuttings & young plants,Floriculture & ornamentals,S,Suitable
 Meru,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Meru,Orchids,Floriculture & ornamentals,C,Controlled environment
 Meru,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Meru,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Meru,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Meru,Napier grass,Fodder & pasture,S,Suitable
 Meru,Brachiaria,Fodder & pasture,S,Suitable
 Meru,Rhodes grass,Fodder & pasture,S,Suitable
@@ -2769,7 +2769,7 @@ Migori,Mulberry sericulture,Industrial & cash crops,M,Marginal
 Migori,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Migori,Orchids,Floriculture & ornamentals,C,Controlled environment
 Migori,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Migori,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Migori,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Migori,Napier grass,Fodder & pasture,S,Suitable
 Migori,Brachiaria,Fodder & pasture,S,Suitable
 Migori,Rhodes grass,Fodder & pasture,S,Suitable
@@ -2832,7 +2832,7 @@ Mombasa,Mushrooms button,Mushrooms,C,Controlled environment
 Mombasa,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Mombasa,Orchids,Floriculture & ornamentals,C,Controlled environment
 Mombasa,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Mombasa,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Mombasa,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Mombasa,Napier grass,Fodder & pasture,M,Marginal
 Mombasa,Brachiaria,Fodder & pasture,M,Marginal
 Mombasa,Rhodes grass,Fodder & pasture,M,Marginal
@@ -2951,11 +2951,11 @@ Muranga,Hypericum,Floriculture & ornamentals,M,Marginal
 Muranga,Summer flowers,Floriculture & ornamentals,S,Suitable
 Muranga,Tuberose,Floriculture & ornamentals,M,Marginal
 Muranga,Cut foliage,Floriculture & ornamentals,S,Suitable
-Muranga,Flower cuttings young plants,Floriculture & ornamentals,S,Suitable
+Muranga,Flower cuttings & young plants,Floriculture & ornamentals,S,Suitable
 Muranga,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Muranga,Orchids,Floriculture & ornamentals,C,Controlled environment
 Muranga,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Muranga,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Muranga,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Muranga,Napier grass,Fodder & pasture,S,Suitable
 Muranga,Brachiaria,Fodder & pasture,S,Suitable
 Muranga,Rhodes grass,Fodder & pasture,S,Suitable
@@ -3018,7 +3018,7 @@ Nairobi,Roses,Floriculture & ornamentals,M,Marginal
 Nairobi,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Nairobi,Orchids,Floriculture & ornamentals,C,Controlled environment
 Nairobi,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Nairobi,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Nairobi,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Nairobi,Napier grass,Fodder & pasture,M,Marginal
 Nairobi,Brachiaria,Fodder & pasture,M,Marginal
 Nairobi,Rhodes grass,Fodder & pasture,M,Marginal
@@ -3129,11 +3129,11 @@ Nakuru,Summer flowers,Floriculture & ornamentals,S,Suitable
 Nakuru,Lilies & bulbs,Floriculture & ornamentals,M,Marginal
 Nakuru,Proteas,Floriculture & ornamentals,M,Marginal
 Nakuru,Cut foliage,Floriculture & ornamentals,S,Suitable
-Nakuru,Flower cuttings young plants,Floriculture & ornamentals,S,Suitable
+Nakuru,Flower cuttings & young plants,Floriculture & ornamentals,S,Suitable
 Nakuru,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Nakuru,Orchids,Floriculture & ornamentals,C,Controlled environment
 Nakuru,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Nakuru,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Nakuru,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Nakuru,Napier grass,Fodder & pasture,S,Suitable
 Nakuru,Brachiaria,Fodder & pasture,S,Suitable
 Nakuru,Rhodes grass,Fodder & pasture,S,Suitable
@@ -3238,7 +3238,7 @@ Nandi,Cut foliage,Floriculture & ornamentals,M,Marginal
 Nandi,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Nandi,Orchids,Floriculture & ornamentals,C,Controlled environment
 Nandi,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Nandi,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Nandi,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Nandi,Napier grass,Fodder & pasture,S,Suitable
 Nandi,Brachiaria,Fodder & pasture,S,Suitable
 Nandi,Rhodes grass,Fodder & pasture,S,Suitable
@@ -3349,7 +3349,7 @@ Narok,Cut foliage,Floriculture & ornamentals,M,Marginal
 Narok,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Narok,Orchids,Floriculture & ornamentals,C,Controlled environment
 Narok,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Narok,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Narok,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Narok,Napier grass,Fodder & pasture,S,Suitable
 Narok,Brachiaria,Fodder & pasture,S,Suitable
 Narok,Rhodes grass,Fodder & pasture,S,Suitable
@@ -3452,7 +3452,7 @@ Nyamira,Cut foliage,Floriculture & ornamentals,M,Marginal
 Nyamira,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Nyamira,Orchids,Floriculture & ornamentals,C,Controlled environment
 Nyamira,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Nyamira,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Nyamira,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Nyamira,Napier grass,Fodder & pasture,S,Suitable
 Nyamira,Brachiaria,Fodder & pasture,S,Suitable
 Nyamira,Rhodes grass,Fodder & pasture,S,Suitable
@@ -3556,7 +3556,7 @@ Nyandarua,Cut foliage,Floriculture & ornamentals,M,Marginal
 Nyandarua,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Nyandarua,Orchids,Floriculture & ornamentals,C,Controlled environment
 Nyandarua,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Nyandarua,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Nyandarua,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Nyandarua,Napier grass,Fodder & pasture,S,Suitable
 Nyandarua,Brachiaria,Fodder & pasture,S,Suitable
 Nyandarua,Rhodes grass,Fodder & pasture,S,Suitable
@@ -3673,11 +3673,11 @@ Nyeri,Summer flowers,Floriculture & ornamentals,S,Suitable
 Nyeri,Lilies & bulbs,Floriculture & ornamentals,M,Marginal
 Nyeri,Proteas,Floriculture & ornamentals,M,Marginal
 Nyeri,Cut foliage,Floriculture & ornamentals,S,Suitable
-Nyeri,Flower cuttings young plants,Floriculture & ornamentals,M,Marginal
+Nyeri,Flower cuttings & young plants,Floriculture & ornamentals,M,Marginal
 Nyeri,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Nyeri,Orchids,Floriculture & ornamentals,C,Controlled environment
 Nyeri,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Nyeri,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Nyeri,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Nyeri,Napier grass,Fodder & pasture,S,Suitable
 Nyeri,Brachiaria,Fodder & pasture,S,Suitable
 Nyeri,Rhodes grass,Fodder & pasture,S,Suitable
@@ -3743,7 +3743,7 @@ Samburu,Myrrh (Commiphora),Gums & resins,S,Suitable
 Samburu,Frankincense (Boswellia),Gums & resins,S,Suitable
 Samburu,Orchids,Floriculture & ornamentals,C,Controlled environment
 Samburu,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Samburu,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Samburu,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Samburu,Napier grass,Fodder & pasture,I,Irrigation only
 Samburu,Brachiaria,Fodder & pasture,M,Marginal
 Samburu,Rhodes grass,Fodder & pasture,M,Marginal
@@ -3834,7 +3834,7 @@ Siaya,Cocoa,Industrial & cash crops,M,Marginal
 Siaya,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Siaya,Orchids,Floriculture & ornamentals,C,Controlled environment
 Siaya,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Siaya,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Siaya,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Siaya,Napier grass,Fodder & pasture,S,Suitable
 Siaya,Brachiaria,Fodder & pasture,S,Suitable
 Siaya,Rhodes grass,Fodder & pasture,S,Suitable
@@ -3936,7 +3936,7 @@ Taita Taveta,"Gum talha (yellow acacia, A. seyal)",Gums & resins,M,Marginal
 Taita Taveta,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Taita Taveta,Orchids,Floriculture & ornamentals,C,Controlled environment
 Taita Taveta,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Taita Taveta,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Taita Taveta,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Taita Taveta,Napier grass,Fodder & pasture,S,Suitable
 Taita Taveta,Brachiaria,Fodder & pasture,S,Suitable
 Taita Taveta,Rhodes grass,Fodder & pasture,S,Suitable
@@ -4022,7 +4022,7 @@ Tana River,Myrrh (Commiphora),Gums & resins,M,Marginal
 Tana River,Frankincense (Boswellia),Gums & resins,M,Marginal
 Tana River,Orchids,Floriculture & ornamentals,C,Controlled environment
 Tana River,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Tana River,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Tana River,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Tana River,Napier grass,Fodder & pasture,I,Irrigation only
 Tana River,Brachiaria,Fodder & pasture,M,Marginal
 Tana River,Rhodes grass,Fodder & pasture,M,Marginal
@@ -4138,7 +4138,7 @@ Tharaka Nithi,Cut foliage,Floriculture & ornamentals,M,Marginal
 Tharaka Nithi,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Tharaka Nithi,Orchids,Floriculture & ornamentals,C,Controlled environment
 Tharaka Nithi,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Tharaka Nithi,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Tharaka Nithi,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Tharaka Nithi,Napier grass,Fodder & pasture,S,Suitable
 Tharaka Nithi,Brachiaria,Fodder & pasture,S,Suitable
 Tharaka Nithi,Rhodes grass,Fodder & pasture,S,Suitable
@@ -4251,7 +4251,7 @@ Trans Nzoia,Cut foliage,Floriculture & ornamentals,M,Marginal
 Trans Nzoia,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Trans Nzoia,Orchids,Floriculture & ornamentals,C,Controlled environment
 Trans Nzoia,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Trans Nzoia,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Trans Nzoia,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Trans Nzoia,Napier grass,Fodder & pasture,S,Suitable
 Trans Nzoia,Brachiaria,Fodder & pasture,S,Suitable
 Trans Nzoia,Rhodes grass,Fodder & pasture,S,Suitable
@@ -4323,7 +4323,7 @@ Turkana,Myrrh (Commiphora),Gums & resins,S,Suitable
 Turkana,Frankincense (Boswellia),Gums & resins,M,Marginal
 Turkana,Orchids,Floriculture & ornamentals,C,Controlled environment
 Turkana,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Turkana,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Turkana,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Turkana,Napier grass,Fodder & pasture,I,Irrigation only
 Turkana,Brachiaria,Fodder & pasture,M,Marginal
 Turkana,Rhodes grass,Fodder & pasture,M,Marginal
@@ -4427,7 +4427,7 @@ Uasin Gishu,Cut foliage,Floriculture & ornamentals,M,Marginal
 Uasin Gishu,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Uasin Gishu,Orchids,Floriculture & ornamentals,C,Controlled environment
 Uasin Gishu,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Uasin Gishu,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Uasin Gishu,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Uasin Gishu,Napier grass,Fodder & pasture,S,Suitable
 Uasin Gishu,Brachiaria,Fodder & pasture,S,Suitable
 Uasin Gishu,Rhodes grass,Fodder & pasture,S,Suitable
@@ -4525,7 +4525,7 @@ Vihiga,Cut foliage,Floriculture & ornamentals,M,Marginal
 Vihiga,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Vihiga,Orchids,Floriculture & ornamentals,C,Controlled environment
 Vihiga,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Vihiga,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+Vihiga,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 Vihiga,Napier grass,Fodder & pasture,S,Suitable
 Vihiga,Brachiaria,Fodder & pasture,S,Suitable
 Vihiga,Rhodes grass,Fodder & pasture,S,Suitable
@@ -4590,7 +4590,7 @@ Wajir,Myrrh (Commiphora),Gums & resins,S,Suitable
 Wajir,Frankincense (Boswellia),Gums & resins,S,Suitable
 Wajir,Orchids,Floriculture & ornamentals,C,Controlled environment
 Wajir,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-Wajir,Ornamental nursery landscaping,Floriculture & ornamentals,M,Marginal
+Wajir,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Wajir,Napier grass,Fodder & pasture,I,Irrigation only
 Wajir,Brachiaria,Fodder & pasture,M,Marginal
 Wajir,Rhodes grass,Fodder & pasture,M,Marginal
@@ -4692,7 +4692,7 @@ West Pokot,Cut foliage,Floriculture & ornamentals,M,Marginal
 West Pokot,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 West Pokot,Orchids,Floriculture & ornamentals,C,Controlled environment
 West Pokot,Succulents & cacti,Floriculture & ornamentals,M,Marginal
-West Pokot,Ornamental nursery landscaping,Floriculture & ornamentals,S,Suitable
+West Pokot,Ornamental nursery & landscaping,Floriculture & ornamentals,S,Suitable
 West Pokot,Napier grass,Fodder & pasture,S,Suitable
 West Pokot,Brachiaria,Fodder & pasture,S,Suitable
 West Pokot,Rhodes grass,Fodder & pasture,S,Suitable
