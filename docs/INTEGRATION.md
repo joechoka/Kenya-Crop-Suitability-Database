@@ -15,6 +15,9 @@ Each file below always serves the latest version on `main`:
 | Suitability grid (CSV) | https://raw.githubusercontent.com/joechoka/Kenya-Crop-Suitability-Database/main/data/crop_suitability_matrix.csv |
 | Suitability, one row per county and crop (CSV) | https://raw.githubusercontent.com/joechoka/Kenya-Crop-Suitability-Database/main/data/crop_suitability_long.csv |
 | Crop list (CSV) | https://raw.githubusercontent.com/joechoka/Kenya-Crop-Suitability-Database/main/data/crop_list.csv |
+| Greenhouse crops (JSON) | https://raw.githubusercontent.com/joechoka/Kenya-Crop-Suitability-Database/main/data/json/greenhouse.json |
+| Greenhouse crops and AEZs (CSV) | https://raw.githubusercontent.com/joechoka/Kenya-Crop-Suitability-Database/main/data/greenhouse_crops.csv |
+| Greenhouse suitability grid (CSV) | https://raw.githubusercontent.com/joechoka/Kenya-Crop-Suitability-Database/main/data/greenhouse_suitability_matrix.csv |
 
 ## What the JSON holds
 

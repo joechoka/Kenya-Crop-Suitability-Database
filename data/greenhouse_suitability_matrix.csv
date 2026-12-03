@@ -1,0 +1,48 @@
+county,aez_zones,Tomatoes,Capsicum (sweet pepper),Cucumber (English),Chillies,Courgette,Brinjal (eggplant),Sweet melon,"Watermelon (seedless, trellised)",French beans,Lettuce and salad greens,Kale and spinach,"Herbs (basil, coriander, mint, parsley)",Strawberries,Roses,Carnations,Chrysanthemum and flower cuttings,Vegetable seedlings (nurseries),Fruit tree seedlings (grafted),Microgreens,Mushrooms (oyster),Mushrooms (button),"Hydroponic fodder (barley, maize)"
+Baringo,"LH, UM, LM, IL",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Bomet,"LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Bungoma,"LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Busia,LM,S,S,S,S,S,S,S,S,S,M,M,M,M,,,M,S,S,S,S,,S
+Elgeyo Marakwet,"UH, LH, UM, LM, IL",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Embu,"UH, LH, UM, LM, IL",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Garissa,IL (arid),M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,S,S,M,S
+Homa Bay,LM,S,S,S,S,S,S,S,S,S,M,M,M,M,,,M,S,S,S,S,,S
+Isiolo,"LM, IL",M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,S,S,M,S
+Kajiado,"LH, UM, LM, IL",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Kakamega,"LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Kericho,"LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Kiambu,"UH, LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Kilifi,"CL, IL",M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,S,S,S,S,,S
+Kirinyaga,"UH, LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Kisii,"LH, UM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Kisumu,LM,S,S,S,S,S,S,S,S,S,M,M,M,M,,,M,S,S,S,S,,S
+Kitui,"UM, LM, IL",S,S,S,S,S,S,S,S,S,M,M,M,M,M,M,M,S,S,S,S,M,S
+Kwale,"CL, IL",M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,S,S,S,S,,S
+Laikipia,"LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Lamu,"CL, IL",M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,S,S,S,S,,S
+Machakos,"UM, LM, IL",S,S,S,S,S,S,S,S,S,M,M,M,M,M,M,M,S,S,S,S,M,S
+Makueni,"UM, LM, IL",S,S,S,S,S,S,S,S,S,M,M,M,M,M,M,M,S,S,S,S,M,S
+Mandera,IL (arid),M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,S,S,M,S
+Marsabit,IL; UM on Mt Marsabit,M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,S,S,M,S
+Meru,"UH, LH, UM, LM, IL",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Migori,"UM, LM",S,S,S,S,S,S,S,S,S,M,M,M,M,M,M,M,S,S,S,S,M,S
+Mombasa,CL,M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,S,S,S,S,M,S
+Muranga,"UH, LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Nairobi,"UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Nakuru,"UH, LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Nandi,"LH, UM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Narok,"UH, LH, UM, LM, IL",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Nyamira,"LH, UM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Nyandarua,"UH, LH",M,M,M,M,M,M,M,M,M,S,S,S,S,S,S,S,S,S,S,S,S,S
+Nyeri,"UH, LH, UM, LM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Samburu,"LH, UM, LM, IL",M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,S,S,M,S
+Siaya,LM,S,S,S,S,S,S,S,S,S,M,M,M,M,,,M,S,S,S,S,,S
+Taita Taveta,"UM (Taita Hills), LM, IL",S,S,S,S,S,S,S,S,S,M,M,M,M,M,M,M,S,S,S,S,M,S
+Tana River,"CL, IL",M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,S,S,M,S
+Tharaka Nithi,"UH, LH, UM, LM, IL",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Trans Nzoia,"LH, UM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Turkana,IL (arid),M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,S,S,M,S
+Uasin Gishu,"LH, UM",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
+Vihiga,"UM, LM",S,S,S,S,S,S,S,S,S,M,M,M,M,M,M,M,S,S,S,S,M,S
+Wajir,IL (arid),M,M,M,M,M,M,M,M,M,M,M,M,M,,,M,M,M,S,S,M,S
+West Pokot,"LH, UM, LM, IL",S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S,S
