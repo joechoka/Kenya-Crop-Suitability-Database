@@ -79,7 +79,7 @@ Data → Get Data → From Web, paste a CSV link above, then Load. Refresh pulls
 ## Keeping it current
 
 1. Edit `data/raw/caips_master.csv`.
-2. Run `python3 scripts/export_data.py` to rebuild every CSV and JSON file.
+2. Run `python3 scripts/export_data.py` and `python3 scripts/greenhouse.py` to rebuild every CSV and JSON file.
 3. Commit and push. Every project reading the links above picks up the change.
 
 The crop ratings are a first screen; see `docs/legend_and_sources.md` for method and caveats.
