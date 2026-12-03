@@ -15,8 +15,8 @@ It is built to support agribusiness planning, value-chain targeting and agricult
 | `data/crop_suitability_matrix.csv` | Counties × 194 crops, one rating code per cell (wide format, for spreadsheets) |
 | `data/crop_suitability_long.csv` | The same ratings as one row per county and crop, with category and rating label (long format, for analysis and dashboards) |
 | `data/crop_list.csv` | Each crop with its category, the number of counties per rating, and the counties rated suitable |
-| `data/greenhouse_crops.csv` | 22 greenhouse (protected cultivation) crops with their best and workable AEZs, altitude and temperature range, Kenyan production hubs, and the counties rated good or possible |
-| `data/greenhouse_suitability_matrix.csv` | Counties × 22 greenhouse crops: S = good greenhouse zone, M = possible with extra cooling, heating, shading or water investment |
+| `data/greenhouse_crops.csv` | 24 greenhouse and controlled-environment crops (greenhouses, shade nets, dark growing rooms for mushrooms, indoor racks) with their growing system, best and workable AEZs, altitude and temperature range, Kenyan production hubs, and the counties rated good or possible |
+| `data/greenhouse_suitability_matrix.csv` | Counties × 24 greenhouse and controlled-environment crops: S = good zone, M = possible with extra cooling, heating, shading or water investment |
 | `data/raw/caips_master.csv` | The master file the others are generated from |
 | `scripts/export_data.py` | Regenerates the four data files from the master file |
 | `scripts/greenhouse.py` | Regenerates the greenhouse files from the county AEZ zones |
@@ -48,13 +48,14 @@ The crop ratings are a **first screen**, compiled from the standard Jaetzold agr
 
 The CAIP site details come from the Ministry of Investments, Trade and Industry's March 2026 progress report, county government publications and news reports, cited row by row in `caip_sites.csv`. As of December 2025, 13 counties had not started their CAIPs; their rows say so.
 
-## Greenhouse crops
+## Greenhouse and controlled-environment crops
 
 Greenhouses are rated as a separate layer, because a greenhouse changes where a crop can grow. In short:
 
 - **Warm-season crops** (tomatoes, capsicum, cucumber, melons, chillies) do best in the upper and lower midland zones (UM, LM), roughly 900 to 2,000 m. Hot lowlands and arid counties need shade nets, cooling and reliable water.
 - **Cool-season crops and flowers** (roses, carnations, lettuce, strawberries, button mushrooms) do best in the highland zones (LH, UH), roughly 1,800 to 2,700 m. Roses and carnations are not rated for hot lowland and arid counties.
-- **Indoor systems** (microgreens, oyster mushrooms, hydroponic fodder) and nurseries are possible in every county where water is reliable.
+- **Mushrooms** are grown in dark growing rooms, not glass greenhouses. Oyster and reishi tolerate warmth and suit every county. Button and shiitake need cool rooms, so they do best in the highlands and upper midlands (LH, UM) and need cooling elsewhere.
+- **Other indoor systems** (microgreens, hydroponic fodder) and nurseries are possible in every county where water is reliable.
 
 Greenhouse ratings are a first screen like the open-field ones. Water quality, power, market access and pest pressure decide viability on a given site.
 
