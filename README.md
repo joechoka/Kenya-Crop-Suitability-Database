@@ -45,6 +45,18 @@ The crop ratings are a **first screen**, compiled from the standard Jaetzold agr
 
 The CAIP site details come from the Ministry of Investments, Trade and Industry's March 2026 progress report, county government publications and news reports, cited row by row in `caip_sites.csv`. As of December 2025, 13 counties had not started their CAIPs; their rows say so.
 
+## Connected projects
+
+These projects read from this database:
+
+| Project | How it uses the data |
+|---|---|
+| [VOFA business plans](https://github.com/joechoka/mofirms-website/tree/main/vofa-innovative-business-plans) | Each value-chain folder has a `CROP_SUITABILITY.md`, refreshed by `scripts/sync_crop_suitability.py` |
+| MoFirms website (mofirm.co.ke) | A `/crop-suitability/` page that reads the JSON files live |
+| [Muguga Agri-City](https://github.com/joechoka/Muguga-AgriCity-Market-and-Value-Chain-Project) | Supply-catchment screen for Kiambu and neighbouring counties |
+| [MOFirms learning module](https://github.com/joechoka/MOFirms-Organic-Farming-Concepts-Learning-Module) | Crop-choice learning resource and exercise |
+| Agricultural Credit Guarantee concept paper | County and value-chain targeting note |
+
 ## Regenerating the data files
 
 ```bash
