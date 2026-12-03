@@ -209,6 +209,7 @@ Bungoma,Soya,Oil crops,S,Suitable
 Bungoma,Groundnuts,Oil crops,S,Suitable
 Bungoma,Sunflower,Oil crops,S,Suitable
 Bungoma,Oil palm,Oil crops,M,Marginal
+Bungoma,Sacha inchi,Oil crops,M,Marginal
 Bungoma,Cassava,Roots & tubers,S,Suitable
 Bungoma,Sweet potato,Roots & tubers,S,Suitable
 Bungoma,Irish potato,Roots & tubers,M,Marginal
@@ -259,6 +260,7 @@ Bungoma,Sage,Herbs & spices,M,Marginal
 Bungoma,Chives,Herbs & spices,S,Suitable
 Bungoma,Citronella,Essential oils & medicinal,M,Marginal
 Bungoma,Vetiver,Essential oils & medicinal,S,Suitable
+Bungoma,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Bungoma,Mushrooms oyster,Mushrooms,C,Controlled environment
 Bungoma,Mushrooms button,Mushrooms,C,Controlled environment
 Bungoma,Tea,Industrial & cash crops,M,Marginal
@@ -269,6 +271,7 @@ Bungoma,Tobacco,Industrial & cash crops,S,Suitable
 Bungoma,Stevia,Industrial & cash crops,M,Marginal
 Bungoma,Bamboo,Industrial & cash crops,M,Marginal
 Bungoma,Mulberry sericulture,Industrial & cash crops,M,Marginal
+Bungoma,Cocoa,Industrial & cash crops,M,Marginal
 Bungoma,Cut foliage,Floriculture & ornamentals,M,Marginal
 Bungoma,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Bungoma,Orchids,Floriculture & ornamentals,C,Controlled environment
@@ -304,6 +307,7 @@ Busia,Oil palm,Oil crops,S,Suitable
 Busia,Moringa,Oil crops,S,Suitable
 Busia,Castor,Oil crops,S,Suitable
 Busia,Jatropha,Oil crops,M,Marginal
+Busia,Sacha inchi,Oil crops,M,Marginal
 Busia,Cassava,Roots & tubers,S,Suitable
 Busia,Sweet potato,Roots & tubers,S,Suitable
 Busia,Arrowroots,Roots & tubers,M,Marginal
@@ -359,12 +363,14 @@ Busia,Chives,Herbs & spices,S,Suitable
 Busia,Citronella,Essential oils & medicinal,S,Suitable
 Busia,Vetiver,Essential oils & medicinal,S,Suitable
 Busia,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
+Busia,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Busia,Mushrooms oyster,Mushrooms,C,Controlled environment
 Busia,Mushrooms button,Mushrooms,C,Controlled environment
 Busia,Sugarcane,Industrial & cash crops,M,Marginal
 Busia,Cotton,Industrial & cash crops,S,Suitable
 Busia,Tobacco,Industrial & cash crops,S,Suitable
 Busia,Mulberry sericulture,Industrial & cash crops,M,Marginal
+Busia,Cocoa,Industrial & cash crops,M,Marginal
 Busia,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Busia,Orchids,Floriculture & ornamentals,C,Controlled environment
 Busia,Succulents & cacti,Floriculture & ornamentals,M,Marginal
@@ -732,6 +738,7 @@ Homa Bay,Oil palm,Oil crops,M,Marginal
 Homa Bay,Moringa,Oil crops,S,Suitable
 Homa Bay,Castor,Oil crops,S,Suitable
 Homa Bay,Jatropha,Oil crops,M,Marginal
+Homa Bay,Sacha inchi,Oil crops,M,Marginal
 Homa Bay,Cassava,Roots & tubers,S,Suitable
 Homa Bay,Sweet potato,Roots & tubers,S,Suitable
 Homa Bay,Chillies,Vegetables,S,Suitable
@@ -784,6 +791,7 @@ Homa Bay,Chives,Herbs & spices,S,Suitable
 Homa Bay,Citronella,Essential oils & medicinal,S,Suitable
 Homa Bay,Vetiver,Essential oils & medicinal,S,Suitable
 Homa Bay,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
+Homa Bay,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Homa Bay,Mushrooms oyster,Mushrooms,C,Controlled environment
 Homa Bay,Mushrooms button,Mushrooms,C,Controlled environment
 Homa Bay,Sugarcane,Industrial & cash crops,S,Suitable
@@ -986,6 +994,7 @@ Kakamega,Soya,Oil crops,S,Suitable
 Kakamega,Groundnuts,Oil crops,S,Suitable
 Kakamega,Sunflower,Oil crops,S,Suitable
 Kakamega,Oil palm,Oil crops,M,Marginal
+Kakamega,Sacha inchi,Oil crops,M,Marginal
 Kakamega,Cassava,Roots & tubers,S,Suitable
 Kakamega,Sweet potato,Roots & tubers,S,Suitable
 Kakamega,Arrowroots,Roots & tubers,S,Suitable
@@ -1040,6 +1049,7 @@ Kakamega,Chives,Herbs & spices,S,Suitable
 Kakamega,Citronella,Essential oils & medicinal,M,Marginal
 Kakamega,Vetiver,Essential oils & medicinal,S,Suitable
 Kakamega,Artemisia,Essential oils & medicinal,S,Suitable
+Kakamega,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,S,Suitable
 Kakamega,Mushrooms oyster,Mushrooms,C,Controlled environment
 Kakamega,Mushrooms button,Mushrooms,C,Controlled environment
 Kakamega,Tea,Industrial & cash crops,S,Suitable
@@ -1050,6 +1060,7 @@ Kakamega,Tobacco,Industrial & cash crops,M,Marginal
 Kakamega,Stevia,Industrial & cash crops,M,Marginal
 Kakamega,Bamboo,Industrial & cash crops,M,Marginal
 Kakamega,Mulberry sericulture,Industrial & cash crops,M,Marginal
+Kakamega,Cocoa,Industrial & cash crops,M,Marginal
 Kakamega,Cut foliage,Floriculture & ornamentals,M,Marginal
 Kakamega,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Kakamega,Orchids,Floriculture & ornamentals,C,Controlled environment
@@ -1323,6 +1334,7 @@ Kilifi,Coconut,Oil crops,S,Suitable
 Kilifi,Moringa,Oil crops,S,Suitable
 Kilifi,Castor,Oil crops,S,Suitable
 Kilifi,Jatropha,Oil crops,M,Marginal
+Kilifi,Sacha inchi,Oil crops,M,Marginal
 Kilifi,Cassava,Roots & tubers,S,Suitable
 Kilifi,Yams,Roots & tubers,M,Marginal
 Kilifi,Chillies,Vegetables,S,Suitable
@@ -1386,11 +1398,13 @@ Kilifi,Tea tree,Essential oils & medicinal,M,Marginal
 Kilifi,Citronella,Essential oils & medicinal,S,Suitable
 Kilifi,Vetiver,Essential oils & medicinal,S,Suitable
 Kilifi,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
+Kilifi,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Kilifi,Mushrooms oyster,Mushrooms,C,Controlled environment
 Kilifi,Mushrooms button,Mushrooms,C,Controlled environment
 Kilifi,Cotton,Industrial & cash crops,M,Marginal
 Kilifi,Sisal,Industrial & cash crops,S,Suitable
 Kilifi,Mulberry sericulture,Industrial & cash crops,M,Marginal
+Kilifi,Cocoa,Industrial & cash crops,M,Marginal
 Kilifi,Tuberose,Floriculture & ornamentals,M,Marginal
 Kilifi,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Kilifi,Orchids,Floriculture & ornamentals,C,Controlled environment
@@ -1607,6 +1621,7 @@ Kisii,Rose geranium,Essential oils & medicinal,M,Marginal
 Kisii,Citronella,Essential oils & medicinal,M,Marginal
 Kisii,Vetiver,Essential oils & medicinal,S,Suitable
 Kisii,Artemisia,Essential oils & medicinal,S,Suitable
+Kisii,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Kisii,Mushrooms oyster,Mushrooms,C,Controlled environment
 Kisii,Mushrooms button,Mushrooms,C,Controlled environment
 Kisii,Tea,Industrial & cash crops,S,Suitable
@@ -1658,6 +1673,7 @@ Kisumu,Oil palm,Oil crops,M,Marginal
 Kisumu,Moringa,Oil crops,S,Suitable
 Kisumu,Castor,Oil crops,M,Marginal
 Kisumu,Jatropha,Oil crops,M,Marginal
+Kisumu,Sacha inchi,Oil crops,M,Marginal
 Kisumu,Cassava,Roots & tubers,S,Suitable
 Kisumu,Sweet potato,Roots & tubers,S,Suitable
 Kisumu,Chillies,Vegetables,S,Suitable
@@ -1854,6 +1870,7 @@ Kwale,Coconut,Oil crops,S,Suitable
 Kwale,Moringa,Oil crops,S,Suitable
 Kwale,Castor,Oil crops,S,Suitable
 Kwale,Jatropha,Oil crops,M,Marginal
+Kwale,Sacha inchi,Oil crops,M,Marginal
 Kwale,Cassava,Roots & tubers,S,Suitable
 Kwale,Yams,Roots & tubers,M,Marginal
 Kwale,Chillies,Vegetables,S,Suitable
@@ -1917,12 +1934,14 @@ Kwale,Tea tree,Essential oils & medicinal,M,Marginal
 Kwale,Citronella,Essential oils & medicinal,S,Suitable
 Kwale,Vetiver,Essential oils & medicinal,S,Suitable
 Kwale,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
+Kwale,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Kwale,Mushrooms oyster,Mushrooms,C,Controlled environment
 Kwale,Mushrooms button,Mushrooms,C,Controlled environment
 Kwale,Sugarcane,Industrial & cash crops,S,Suitable
 Kwale,Cotton,Industrial & cash crops,M,Marginal
 Kwale,Sisal,Industrial & cash crops,S,Suitable
 Kwale,Mulberry sericulture,Industrial & cash crops,M,Marginal
+Kwale,Cocoa,Industrial & cash crops,M,Marginal
 Kwale,Tuberose,Floriculture & ornamentals,M,Marginal
 Kwale,Potted & indoor foliage,Floriculture & ornamentals,S,Suitable
 Kwale,Orchids,Floriculture & ornamentals,C,Controlled environment
@@ -2084,6 +2103,7 @@ Lamu,Coconut,Oil crops,S,Suitable
 Lamu,Moringa,Oil crops,S,Suitable
 Lamu,Castor,Oil crops,M,Marginal
 Lamu,Jatropha,Oil crops,M,Marginal
+Lamu,Sacha inchi,Oil crops,M,Marginal
 Lamu,Cassava,Roots & tubers,S,Suitable
 Lamu,Chillies,Vegetables,S,Suitable
 Lamu,Tomatoes,Vegetables,S,Suitable
@@ -2681,6 +2701,7 @@ Migori,Simsim,Oil crops,M,Marginal
 Migori,Moringa,Oil crops,S,Suitable
 Migori,Castor,Oil crops,M,Marginal
 Migori,Jatropha,Oil crops,M,Marginal
+Migori,Sacha inchi,Oil crops,M,Marginal
 Migori,Cassava,Roots & tubers,S,Suitable
 Migori,Sweet potato,Roots & tubers,S,Suitable
 Migori,Chillies,Vegetables,S,Suitable
@@ -2734,6 +2755,7 @@ Migori,Chives,Herbs & spices,S,Suitable
 Migori,Citronella,Essential oils & medicinal,S,Suitable
 Migori,Vetiver,Essential oils & medicinal,S,Suitable
 Migori,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
+Migori,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Migori,Mushrooms oyster,Mushrooms,C,Controlled environment
 Migori,Mushrooms button,Mushrooms,C,Controlled environment
 Migori,Sugarcane,Industrial & cash crops,S,Suitable
@@ -3191,6 +3213,7 @@ Nandi,Rose geranium,Essential oils & medicinal,M,Marginal
 Nandi,Citronella,Essential oils & medicinal,M,Marginal
 Nandi,Vetiver,Essential oils & medicinal,S,Suitable
 Nandi,Artemisia,Essential oils & medicinal,S,Suitable
+Nandi,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Nandi,Mushrooms oyster,Mushrooms,C,Controlled environment
 Nandi,Mushrooms button,Mushrooms,C,Controlled environment
 Nandi,Tea,Industrial & cash crops,S,Suitable
@@ -3404,6 +3427,7 @@ Nyamira,Rose geranium,Essential oils & medicinal,M,Marginal
 Nyamira,Citronella,Essential oils & medicinal,M,Marginal
 Nyamira,Vetiver,Essential oils & medicinal,S,Suitable
 Nyamira,Artemisia,Essential oils & medicinal,S,Suitable
+Nyamira,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Nyamira,Mushrooms oyster,Mushrooms,C,Controlled environment
 Nyamira,Mushrooms button,Mushrooms,C,Controlled environment
 Nyamira,Tea,Industrial & cash crops,S,Suitable
@@ -3740,6 +3764,7 @@ Siaya,Oil palm,Oil crops,M,Marginal
 Siaya,Moringa,Oil crops,S,Suitable
 Siaya,Castor,Oil crops,S,Suitable
 Siaya,Jatropha,Oil crops,M,Marginal
+Siaya,Sacha inchi,Oil crops,M,Marginal
 Siaya,Cassava,Roots & tubers,S,Suitable
 Siaya,Sweet potato,Roots & tubers,S,Suitable
 Siaya,Arrowroots,Roots & tubers,M,Marginal
@@ -3793,12 +3818,14 @@ Siaya,Chives,Herbs & spices,S,Suitable
 Siaya,Citronella,Essential oils & medicinal,S,Suitable
 Siaya,Vetiver,Essential oils & medicinal,S,Suitable
 Siaya,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
+Siaya,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
 Siaya,Mushrooms oyster,Mushrooms,C,Controlled environment
 Siaya,Mushrooms button,Mushrooms,C,Controlled environment
 Siaya,Sugarcane,Industrial & cash crops,M,Marginal
 Siaya,Cotton,Industrial & cash crops,S,Suitable
 Siaya,Tobacco,Industrial & cash crops,M,Marginal
 Siaya,Mulberry sericulture,Industrial & cash crops,M,Marginal
+Siaya,Cocoa,Industrial & cash crops,M,Marginal
 Siaya,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Siaya,Orchids,Floriculture & ornamentals,C,Controlled environment
 Siaya,Succulents & cacti,Floriculture & ornamentals,M,Marginal
@@ -4421,6 +4448,7 @@ Vihiga,Butter beans (lima),Pulses & legumes,M,Marginal
 Vihiga,Soya,Oil crops,S,Suitable
 Vihiga,Groundnuts,Oil crops,M,Marginal
 Vihiga,Sunflower,Oil crops,S,Suitable
+Vihiga,Sacha inchi,Oil crops,M,Marginal
 Vihiga,Cassava,Roots & tubers,S,Suitable
 Vihiga,Sweet potato,Roots & tubers,S,Suitable
 Vihiga,Arrowroots,Roots & tubers,S,Suitable
@@ -4471,6 +4499,7 @@ Vihiga,Chives,Herbs & spices,S,Suitable
 Vihiga,Citronella,Essential oils & medicinal,M,Marginal
 Vihiga,Vetiver,Essential oils & medicinal,S,Suitable
 Vihiga,Artemisia,Essential oils & medicinal,S,Suitable
+Vihiga,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,S,Suitable
 Vihiga,Mushrooms oyster,Mushrooms,C,Controlled environment
 Vihiga,Mushrooms button,Mushrooms,C,Controlled environment
 Vihiga,Tea,Industrial & cash crops,S,Suitable
@@ -4478,6 +4507,7 @@ Vihiga,Coffee,Industrial & cash crops,M,Marginal
 Vihiga,Stevia,Industrial & cash crops,M,Marginal
 Vihiga,Bamboo,Industrial & cash crops,M,Marginal
 Vihiga,Mulberry sericulture,Industrial & cash crops,M,Marginal
+Vihiga,Cocoa,Industrial & cash crops,M,Marginal
 Vihiga,Cut foliage,Floriculture & ornamentals,M,Marginal
 Vihiga,Potted & indoor foliage,Floriculture & ornamentals,M,Marginal
 Vihiga,Orchids,Floriculture & ornamentals,C,Controlled environment

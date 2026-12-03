@@ -36,6 +36,7 @@ Jojoba,Oil crops,0,8,1,0,
 Safflower,Oil crops,0,8,0,0,
 Linseed,Oil crops,0,6,0,0,
 Jatropha,Oil crops,0,21,0,0,
+Sacha inchi,Oil crops,0,11,0,0,
 Cassava,Roots & tubers,11,10,0,0,Bungoma; Busia; Homa Bay; Kakamega; Kilifi; Kisumu; Kwale; Lamu; Migori; Siaya; Vihiga
 Sweet potato,Roots & tubers,11,5,0,0,Bomet; Bungoma; Busia; Homa Bay; Kakamega; Kisii; Kisumu; Migori; Nyamira; Siaya; Vihiga
 Irish potato,Roots & tubers,14,6,0,0,Bomet; Elgeyo Marakwet; Kericho; Kiambu; Laikipia; Meru; Nakuru; Nandi; Narok; Nyandarua; Nyeri; Trans Nzoia; Uasin Gishu; West Pokot
@@ -134,6 +135,7 @@ Citronella,Essential oils & medicinal,20,17,0,0,Baringo; Busia; Embu; Homa Bay; 
 Vetiver,Essential oils & medicinal,37,10,0,0,Baringo; Bomet; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Siaya; Taita Taveta; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
 Artemisia,Essential oils & medicinal,16,6,0,0,Bomet; Embu; Kakamega; Kericho; Kiambu; Kirinyaga; Kisii; Meru; Muranga; Nakuru; Nandi; Nyamira; Nyeri; Trans Nzoia; Uasin Gishu; Vihiga
 Roselle (hibiscus),Essential oils & medicinal,17,3,2,0,Baringo; Busia; Embu; Homa Bay; Kajiado; Kilifi; Kisumu; Kitui; Kwale; Lamu; Machakos; Makueni; Meru; Migori; Siaya; Taita Taveta; Tharaka Nithi
+"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,2,10,0,0,Kakamega; Vihiga
 Mushrooms oyster,Mushrooms,0,0,0,47,
 Mushrooms button,Mushrooms,0,0,0,47,
 Tea,Industrial & cash crops,14,2,0,0,Bomet; Embu; Kakamega; Kericho; Kiambu; Kirinyaga; Kisii; Meru; Muranga; Nandi; Nyamira; Nyeri; Tharaka Nithi; Vihiga
@@ -149,6 +151,7 @@ Stevia,Industrial & cash crops,0,11,0,0,
 Bamboo,Industrial & cash crops,0,23,0,0,
 Mulberry sericulture,Industrial & cash crops,0,37,0,0,
 Muguka,Industrial & cash crops,1,3,0,0,Embu
+Cocoa,Industrial & cash crops,0,7,0,0,
 Gum arabic (Acacia senegal),Gums & resins,9,3,0,0,Baringo; Garissa; Isiolo; Mandera; Marsabit; Samburu; Turkana; Wajir; West Pokot
 "Gum talha (yellow acacia, A. seyal)",Gums & resins,12,8,0,0,Baringo; Garissa; Isiolo; Kajiado; Kitui; Laikipia; Marsabit; Samburu; Tana River; Turkana; Wajir; West Pokot
 Myrrh (Commiphora),Gums & resins,7,5,0,0,Garissa; Isiolo; Mandera; Marsabit; Samburu; Turkana; Wajir

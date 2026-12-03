@@ -1178,6 +1178,29 @@
   }
  },
  {
+  "crop": "Sacha inchi",
+  "slug": "sacha-inchi",
+  "category": "Oil crops",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kakamega",
+    "Kilifi",
+    "Kisumu",
+    "Kwale",
+    "Lamu",
+    "Migori",
+    "Siaya",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
   "crop": "Cassava",
   "slug": "cassava",
   "category": "Roots & tubers",
@@ -5051,6 +5074,31 @@
   }
  },
  {
+  "crop": "Mukombero, VOFA white ginger (Mondia whitei)",
+  "slug": "mukombero-vofa-white-ginger-mondia-whitei",
+  "category": "Essential oils & medicinal",
+  "counties": {
+   "Suitable": [
+    "Kakamega",
+    "Vihiga"
+   ],
+   "Marginal": [
+    "Bungoma",
+    "Busia",
+    "Homa Bay",
+    "Kilifi",
+    "Kisii",
+    "Kwale",
+    "Migori",
+    "Nandi",
+    "Nyamira",
+    "Siaya"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
   "crop": "Mushrooms oyster",
   "slug": "mushrooms-oyster",
   "category": "Mushrooms",
@@ -5537,6 +5585,25 @@
     "Kirinyaga",
     "Meru",
     "Tharaka Nithi"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Cocoa",
+  "slug": "cocoa",
+  "category": "Industrial & cash crops",
+  "counties": {
+   "Suitable": [],
+   "Marginal": [
+    "Bungoma",
+    "Busia",
+    "Kakamega",
+    "Kilifi",
+    "Kwale",
+    "Siaya",
+    "Vihiga"
    ],
    "Irrigation only": [],
    "Controlled environment": []

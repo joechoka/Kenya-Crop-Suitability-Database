@@ -2,7 +2,7 @@
  "name": "Kenya Crop Suitability Database",
  "version": "2026-12-03",
  "counties": 47,
- "crops": 191,
+ "crops": 194,
  "categories": [
   "Cereals & grains",
   "Pulses & legumes",

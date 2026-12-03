@@ -33,6 +33,7 @@ The ratings are a planning screen. Verify against the County Climate Risk Profil
 
 ## Notes on specific entries
 
+- **Mukombero (VOFA "white ginger"):** *Mondia whitei*, a medicinal vine of western Kenya, not true ginger. True ginger is a separate entry.
 - **Gum talha (yellow acacia):** *Acacia seyal*, the yellow-barked acacia that yields gum talha. Distinct from gum arabic (*Acacia senegal*).
 - **Vihiga CAIP:** sited on 15 acres of Kenya Railways land at Luanda. A second Vihiga CAIP has been reported but not confirmed in public sources.
 - **VOFA:** VOFA's planned crops (soya, sunflower and others) are from the project owner, not a published source.
