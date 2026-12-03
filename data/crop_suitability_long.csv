@@ -262,7 +262,7 @@ Bungoma,Sage,Herbs & spices,M,Marginal
 Bungoma,Chives,Herbs & spices,S,Suitable
 Bungoma,Citronella,Essential oils & medicinal,M,Marginal
 Bungoma,Vetiver,Essential oils & medicinal,S,Suitable
-Bungoma,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Bungoma,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Bungoma,Mushrooms oyster,Mushrooms,C,Controlled environment
 Bungoma,Mushrooms button,Mushrooms,C,Controlled environment
 Bungoma,Tea,Industrial & cash crops,M,Marginal
@@ -366,7 +366,7 @@ Busia,Chives,Herbs & spices,S,Suitable
 Busia,Citronella,Essential oils & medicinal,S,Suitable
 Busia,Vetiver,Essential oils & medicinal,S,Suitable
 Busia,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
-Busia,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Busia,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Busia,Mushrooms oyster,Mushrooms,C,Controlled environment
 Busia,Mushrooms button,Mushrooms,C,Controlled environment
 Busia,Sugarcane,Industrial & cash crops,M,Marginal
@@ -795,7 +795,7 @@ Homa Bay,Chives,Herbs & spices,S,Suitable
 Homa Bay,Citronella,Essential oils & medicinal,S,Suitable
 Homa Bay,Vetiver,Essential oils & medicinal,S,Suitable
 Homa Bay,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
-Homa Bay,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Homa Bay,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Homa Bay,Mushrooms oyster,Mushrooms,C,Controlled environment
 Homa Bay,Mushrooms button,Mushrooms,C,Controlled environment
 Homa Bay,Sugarcane,Industrial & cash crops,S,Suitable
@@ -1055,7 +1055,7 @@ Kakamega,Chives,Herbs & spices,S,Suitable
 Kakamega,Citronella,Essential oils & medicinal,M,Marginal
 Kakamega,Vetiver,Essential oils & medicinal,S,Suitable
 Kakamega,Artemisia,Essential oils & medicinal,S,Suitable
-Kakamega,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,S,Suitable
+Kakamega,Mukombero (Mondia whitei),Essential oils & medicinal,S,Suitable
 Kakamega,Mushrooms oyster,Mushrooms,C,Controlled environment
 Kakamega,Mushrooms button,Mushrooms,C,Controlled environment
 Kakamega,Tea,Industrial & cash crops,S,Suitable
@@ -1404,7 +1404,7 @@ Kilifi,Tea tree,Essential oils & medicinal,M,Marginal
 Kilifi,Citronella,Essential oils & medicinal,S,Suitable
 Kilifi,Vetiver,Essential oils & medicinal,S,Suitable
 Kilifi,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
-Kilifi,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Kilifi,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Kilifi,Mushrooms oyster,Mushrooms,C,Controlled environment
 Kilifi,Mushrooms button,Mushrooms,C,Controlled environment
 Kilifi,Cotton,Industrial & cash crops,M,Marginal
@@ -1628,7 +1628,7 @@ Kisii,Rose geranium,Essential oils & medicinal,M,Marginal
 Kisii,Citronella,Essential oils & medicinal,M,Marginal
 Kisii,Vetiver,Essential oils & medicinal,S,Suitable
 Kisii,Artemisia,Essential oils & medicinal,S,Suitable
-Kisii,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Kisii,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Kisii,Mushrooms oyster,Mushrooms,C,Controlled environment
 Kisii,Mushrooms button,Mushrooms,C,Controlled environment
 Kisii,Tea,Industrial & cash crops,S,Suitable
@@ -1942,7 +1942,7 @@ Kwale,Tea tree,Essential oils & medicinal,M,Marginal
 Kwale,Citronella,Essential oils & medicinal,S,Suitable
 Kwale,Vetiver,Essential oils & medicinal,S,Suitable
 Kwale,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
-Kwale,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Kwale,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Kwale,Mushrooms oyster,Mushrooms,C,Controlled environment
 Kwale,Mushrooms button,Mushrooms,C,Controlled environment
 Kwale,Sugarcane,Industrial & cash crops,S,Suitable
@@ -2764,7 +2764,7 @@ Migori,Chives,Herbs & spices,S,Suitable
 Migori,Citronella,Essential oils & medicinal,S,Suitable
 Migori,Vetiver,Essential oils & medicinal,S,Suitable
 Migori,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
-Migori,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Migori,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Migori,Mushrooms oyster,Mushrooms,C,Controlled environment
 Migori,Mushrooms button,Mushrooms,C,Controlled environment
 Migori,Sugarcane,Industrial & cash crops,S,Suitable
@@ -3223,7 +3223,7 @@ Nandi,Rose geranium,Essential oils & medicinal,M,Marginal
 Nandi,Citronella,Essential oils & medicinal,M,Marginal
 Nandi,Vetiver,Essential oils & medicinal,S,Suitable
 Nandi,Artemisia,Essential oils & medicinal,S,Suitable
-Nandi,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Nandi,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Nandi,Mushrooms oyster,Mushrooms,C,Controlled environment
 Nandi,Mushrooms button,Mushrooms,C,Controlled environment
 Nandi,Tea,Industrial & cash crops,S,Suitable
@@ -3438,7 +3438,7 @@ Nyamira,Rose geranium,Essential oils & medicinal,M,Marginal
 Nyamira,Citronella,Essential oils & medicinal,M,Marginal
 Nyamira,Vetiver,Essential oils & medicinal,S,Suitable
 Nyamira,Artemisia,Essential oils & medicinal,S,Suitable
-Nyamira,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Nyamira,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Nyamira,Mushrooms oyster,Mushrooms,C,Controlled environment
 Nyamira,Mushrooms button,Mushrooms,C,Controlled environment
 Nyamira,Tea,Industrial & cash crops,S,Suitable
@@ -3830,7 +3830,7 @@ Siaya,Chives,Herbs & spices,S,Suitable
 Siaya,Citronella,Essential oils & medicinal,S,Suitable
 Siaya,Vetiver,Essential oils & medicinal,S,Suitable
 Siaya,Roselle (hibiscus),Essential oils & medicinal,S,Suitable
-Siaya,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,M,Marginal
+Siaya,Mukombero (Mondia whitei),Essential oils & medicinal,M,Marginal
 Siaya,Mushrooms oyster,Mushrooms,C,Controlled environment
 Siaya,Mushrooms button,Mushrooms,C,Controlled environment
 Siaya,Sugarcane,Industrial & cash crops,M,Marginal
@@ -4518,7 +4518,7 @@ Vihiga,Chives,Herbs & spices,S,Suitable
 Vihiga,Citronella,Essential oils & medicinal,M,Marginal
 Vihiga,Vetiver,Essential oils & medicinal,S,Suitable
 Vihiga,Artemisia,Essential oils & medicinal,S,Suitable
-Vihiga,"Mukombero, VOFA white ginger (Mondia whitei)",Essential oils & medicinal,S,Suitable
+Vihiga,Mukombero (Mondia whitei),Essential oils & medicinal,S,Suitable
 Vihiga,Mushrooms oyster,Mushrooms,C,Controlled environment
 Vihiga,Mushrooms button,Mushrooms,C,Controlled environment
 Vihiga,Tea,Industrial & cash crops,S,Suitable

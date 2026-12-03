@@ -33,7 +33,7 @@ The ratings are a planning screen. Verify against the County Climate Risk Profil
 
 ## Notes on specific entries
 
-- **Mukombero (VOFA "white ginger"):** *Mondia whitei*, a medicinal vine of western Kenya, not true ginger. True ginger is a separate entry.
+- **Mukombero (Mondia whitei):** sometimes called "white ginger" locally. It is a medicinal vine of western Kenya, not true ginger. True ginger is a separate entry.
 - **Vanilla:** commercially proven only in Kwale (Mwapala, Diani), with KALRO Matuga support; rated marginal across the humid coast, lake basin and western Kenya, where KALRO sees potential. Drought is the main risk, so irrigation or reliable rainfall matters. National output is about 15 tonnes a year.
 - **Gum talha (yellow acacia):** *Acacia seyal*, the yellow-barked acacia that yields gum talha. Distinct from gum arabic (*Acacia senegal*).
 - **Vihiga CAIP:** sited on 15 acres of Kenya Railways land at Luanda. A second Vihiga CAIP has been reported but not confirmed in public sources.
