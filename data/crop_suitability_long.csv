@@ -92,6 +92,7 @@ Baringo,Leucaena,Fodder & pasture,S,Suitable
 Baringo,Gliricidia,Fodder & pasture,S,Suitable
 Baringo,Calliandra,Fodder & pasture,M,Marginal
 Baringo,Kikuyu grass,Fodder & pasture,M,Marginal
+Baringo,Fodder oats,Fodder & pasture,M,Marginal
 Baringo,Neem,Trees & agroforestry,S,Suitable
 Baringo,Melia volkensii,Trees & agroforestry,S,Suitable
 Baringo,Grevillea,Trees & agroforestry,M,Marginal
@@ -99,6 +100,7 @@ Baringo,Eucalyptus,Trees & agroforestry,M,Marginal
 Baringo,Croton megalocarpus,Trees & agroforestry,S,Suitable
 Baringo,Tamarind,Trees & agroforestry,S,Suitable
 Bomet,Maize,Cereals & grains,S,Suitable
+Bomet,Oats,Cereals & grains,M,Marginal
 Bomet,Sweet corn baby corn,Cereals & grains,S,Suitable
 Bomet,Amaranth grain,Cereals & grains,S,Suitable
 Bomet,Quinoa,Cereals & grains,M,Marginal
@@ -191,6 +193,7 @@ Bomet,Leucaena,Fodder & pasture,M,Marginal
 Bomet,Gliricidia,Fodder & pasture,M,Marginal
 Bomet,Calliandra,Fodder & pasture,S,Suitable
 Bomet,Kikuyu grass,Fodder & pasture,S,Suitable
+Bomet,Fodder oats,Fodder & pasture,S,Suitable
 Bomet,Grevillea,Trees & agroforestry,S,Suitable
 Bomet,Eucalyptus,Trees & agroforestry,S,Suitable
 Bomet,Prunus africana,Trees & agroforestry,M,Marginal
@@ -288,6 +291,7 @@ Bungoma,Leucaena,Fodder & pasture,S,Suitable
 Bungoma,Gliricidia,Fodder & pasture,S,Suitable
 Bungoma,Calliandra,Fodder & pasture,S,Suitable
 Bungoma,Kikuyu grass,Fodder & pasture,M,Marginal
+Bungoma,Fodder oats,Fodder & pasture,M,Marginal
 Bungoma,Grevillea,Trees & agroforestry,S,Suitable
 Bungoma,Eucalyptus,Trees & agroforestry,S,Suitable
 Bungoma,Cypress,Trees & agroforestry,M,Marginal
@@ -396,7 +400,7 @@ Elgeyo Marakwet,Sorghum,Cereals & grains,S,Suitable
 Elgeyo Marakwet,Millet,Cereals & grains,S,Suitable
 Elgeyo Marakwet,Wheat,Cereals & grains,S,Suitable
 Elgeyo Marakwet,Barley,Cereals & grains,S,Suitable
-Elgeyo Marakwet,Oats,Cereals & grains,M,Marginal
+Elgeyo Marakwet,Oats,Cereals & grains,S,Suitable
 Elgeyo Marakwet,Sweet corn baby corn,Cereals & grains,S,Suitable
 Elgeyo Marakwet,Amaranth grain,Cereals & grains,S,Suitable
 Elgeyo Marakwet,Quinoa,Cereals & grains,M,Marginal
@@ -500,6 +504,7 @@ Elgeyo Marakwet,Leucaena,Fodder & pasture,M,Marginal
 Elgeyo Marakwet,Gliricidia,Fodder & pasture,M,Marginal
 Elgeyo Marakwet,Calliandra,Fodder & pasture,S,Suitable
 Elgeyo Marakwet,Kikuyu grass,Fodder & pasture,S,Suitable
+Elgeyo Marakwet,Fodder oats,Fodder & pasture,S,Suitable
 Elgeyo Marakwet,Neem,Trees & agroforestry,M,Marginal
 Elgeyo Marakwet,Melia volkensii,Trees & agroforestry,M,Marginal
 Elgeyo Marakwet,Grevillea,Trees & agroforestry,S,Suitable
@@ -637,6 +642,7 @@ Embu,Leucaena,Fodder & pasture,S,Suitable
 Embu,Gliricidia,Fodder & pasture,S,Suitable
 Embu,Calliandra,Fodder & pasture,S,Suitable
 Embu,Kikuyu grass,Fodder & pasture,S,Suitable
+Embu,Fodder oats,Fodder & pasture,S,Suitable
 Embu,Neem,Trees & agroforestry,M,Marginal
 Embu,Melia volkensii,Trees & agroforestry,S,Suitable
 Embu,Grevillea,Trees & agroforestry,S,Suitable
@@ -980,6 +986,7 @@ Kajiado,Leucaena,Fodder & pasture,S,Suitable
 Kajiado,Gliricidia,Fodder & pasture,S,Suitable
 Kajiado,Calliandra,Fodder & pasture,M,Marginal
 Kajiado,Kikuyu grass,Fodder & pasture,M,Marginal
+Kajiado,Fodder oats,Fodder & pasture,M,Marginal
 Kajiado,Neem,Trees & agroforestry,M,Marginal
 Kajiado,Melia volkensii,Trees & agroforestry,S,Suitable
 Kajiado,Grevillea,Trees & agroforestry,M,Marginal
@@ -1082,12 +1089,14 @@ Kakamega,Leucaena,Fodder & pasture,S,Suitable
 Kakamega,Gliricidia,Fodder & pasture,S,Suitable
 Kakamega,Calliandra,Fodder & pasture,S,Suitable
 Kakamega,Kikuyu grass,Fodder & pasture,M,Marginal
+Kakamega,Fodder oats,Fodder & pasture,M,Marginal
 Kakamega,Grevillea,Trees & agroforestry,S,Suitable
 Kakamega,Eucalyptus,Trees & agroforestry,S,Suitable
 Kakamega,Prunus africana,Trees & agroforestry,M,Marginal
 Kakamega,Cypress,Trees & agroforestry,M,Marginal
 Kakamega,Pine,Trees & agroforestry,M,Marginal
 Kericho,Maize,Cereals & grains,S,Suitable
+Kericho,Oats,Cereals & grains,M,Marginal
 Kericho,Sweet corn baby corn,Cereals & grains,S,Suitable
 Kericho,Amaranth grain,Cereals & grains,S,Suitable
 Kericho,Quinoa,Cereals & grains,M,Marginal
@@ -1190,6 +1199,7 @@ Kericho,Leucaena,Fodder & pasture,M,Marginal
 Kericho,Gliricidia,Fodder & pasture,M,Marginal
 Kericho,Calliandra,Fodder & pasture,S,Suitable
 Kericho,Kikuyu grass,Fodder & pasture,S,Suitable
+Kericho,Fodder oats,Fodder & pasture,S,Suitable
 Kericho,Grevillea,Trees & agroforestry,S,Suitable
 Kericho,Eucalyptus,Trees & agroforestry,S,Suitable
 Kericho,Prunus africana,Trees & agroforestry,M,Marginal
@@ -1197,6 +1207,7 @@ Kericho,Cypress,Trees & agroforestry,S,Suitable
 Kericho,Pine,Trees & agroforestry,S,Suitable
 Kericho,Croton megalocarpus,Trees & agroforestry,S,Suitable
 Kiambu,Maize,Cereals & grains,S,Suitable
+Kiambu,Oats,Cereals & grains,M,Marginal
 Kiambu,Sweet corn baby corn,Cereals & grains,S,Suitable
 Kiambu,Amaranth grain,Cereals & grains,S,Suitable
 Kiambu,Quinoa,Cereals & grains,M,Marginal
@@ -1317,6 +1328,7 @@ Kiambu,Leucaena,Fodder & pasture,M,Marginal
 Kiambu,Gliricidia,Fodder & pasture,M,Marginal
 Kiambu,Calliandra,Fodder & pasture,S,Suitable
 Kiambu,Kikuyu grass,Fodder & pasture,S,Suitable
+Kiambu,Fodder oats,Fodder & pasture,S,Suitable
 Kiambu,Grevillea,Trees & agroforestry,S,Suitable
 Kiambu,Eucalyptus,Trees & agroforestry,S,Suitable
 Kiambu,Prunus africana,Trees & agroforestry,M,Marginal
@@ -1552,6 +1564,7 @@ Kirinyaga,Leucaena,Fodder & pasture,S,Suitable
 Kirinyaga,Gliricidia,Fodder & pasture,S,Suitable
 Kirinyaga,Calliandra,Fodder & pasture,S,Suitable
 Kirinyaga,Kikuyu grass,Fodder & pasture,S,Suitable
+Kirinyaga,Fodder oats,Fodder & pasture,S,Suitable
 Kirinyaga,Neem,Trees & agroforestry,M,Marginal
 Kirinyaga,Grevillea,Trees & agroforestry,S,Suitable
 Kirinyaga,Eucalyptus,Trees & agroforestry,S,Suitable
@@ -1661,6 +1674,7 @@ Kisii,Leucaena,Fodder & pasture,M,Marginal
 Kisii,Gliricidia,Fodder & pasture,M,Marginal
 Kisii,Calliandra,Fodder & pasture,S,Suitable
 Kisii,Kikuyu grass,Fodder & pasture,S,Suitable
+Kisii,Fodder oats,Fodder & pasture,S,Suitable
 Kisii,Grevillea,Trees & agroforestry,S,Suitable
 Kisii,Eucalyptus,Trees & agroforestry,S,Suitable
 Kisii,Prunus africana,Trees & agroforestry,M,Marginal
@@ -1977,7 +1991,7 @@ Laikipia,Maize,Cereals & grains,S,Suitable
 Laikipia,Sorghum,Cereals & grains,M,Marginal
 Laikipia,Wheat,Cereals & grains,S,Suitable
 Laikipia,Barley,Cereals & grains,S,Suitable
-Laikipia,Oats,Cereals & grains,M,Marginal
+Laikipia,Oats,Cereals & grains,S,Suitable
 Laikipia,Sweet corn baby corn,Cereals & grains,S,Suitable
 Laikipia,Amaranth grain,Cereals & grains,S,Suitable
 Laikipia,Quinoa,Cereals & grains,M,Marginal
@@ -2091,6 +2105,7 @@ Laikipia,Leucaena,Fodder & pasture,S,Suitable
 Laikipia,Gliricidia,Fodder & pasture,S,Suitable
 Laikipia,Calliandra,Fodder & pasture,S,Suitable
 Laikipia,Kikuyu grass,Fodder & pasture,S,Suitable
+Laikipia,Fodder oats,Fodder & pasture,S,Suitable
 Laikipia,Melia volkensii,Trees & agroforestry,M,Marginal
 Laikipia,Grevillea,Trees & agroforestry,S,Suitable
 Laikipia,Eucalyptus,Trees & agroforestry,S,Suitable
@@ -2304,6 +2319,7 @@ Machakos,Leucaena,Fodder & pasture,S,Suitable
 Machakos,Gliricidia,Fodder & pasture,S,Suitable
 Machakos,Calliandra,Fodder & pasture,M,Marginal
 Machakos,Kikuyu grass,Fodder & pasture,M,Marginal
+Machakos,Fodder oats,Fodder & pasture,M,Marginal
 Machakos,Neem,Trees & agroforestry,S,Suitable
 Machakos,Melia volkensii,Trees & agroforestry,S,Suitable
 Machakos,Grevillea,Trees & agroforestry,M,Marginal
@@ -2686,6 +2702,7 @@ Meru,Leucaena,Fodder & pasture,S,Suitable
 Meru,Gliricidia,Fodder & pasture,S,Suitable
 Meru,Calliandra,Fodder & pasture,S,Suitable
 Meru,Kikuyu grass,Fodder & pasture,S,Suitable
+Meru,Fodder oats,Fodder & pasture,S,Suitable
 Meru,Neem,Trees & agroforestry,M,Marginal
 Meru,Melia volkensii,Trees & agroforestry,S,Suitable
 Meru,Grevillea,Trees & agroforestry,S,Suitable
@@ -2975,6 +2992,7 @@ Muranga,Leucaena,Fodder & pasture,S,Suitable
 Muranga,Gliricidia,Fodder & pasture,S,Suitable
 Muranga,Calliandra,Fodder & pasture,S,Suitable
 Muranga,Kikuyu grass,Fodder & pasture,S,Suitable
+Muranga,Fodder oats,Fodder & pasture,S,Suitable
 Muranga,Grevillea,Trees & agroforestry,S,Suitable
 Muranga,Eucalyptus,Trees & agroforestry,S,Suitable
 Muranga,Prunus africana,Trees & agroforestry,M,Marginal
@@ -3032,13 +3050,14 @@ Nairobi,Ornamental nursery & landscaping,Floriculture & ornamentals,M,Marginal
 Nairobi,Napier grass,Fodder & pasture,M,Marginal
 Nairobi,Brachiaria,Fodder & pasture,M,Marginal
 Nairobi,Rhodes grass,Fodder & pasture,M,Marginal
+Nairobi,Fodder oats,Fodder & pasture,M,Marginal
 Nairobi,Neem,Trees & agroforestry,M,Marginal
 Nakuru,Maize,Cereals & grains,S,Suitable
 Nakuru,Sorghum,Cereals & grains,M,Marginal
 Nakuru,Millet,Cereals & grains,M,Marginal
 Nakuru,Wheat,Cereals & grains,S,Suitable
 Nakuru,Barley,Cereals & grains,S,Suitable
-Nakuru,Oats,Cereals & grains,M,Marginal
+Nakuru,Oats,Cereals & grains,S,Suitable
 Nakuru,Sweet corn baby corn,Cereals & grains,S,Suitable
 Nakuru,Amaranth grain,Cereals & grains,S,Suitable
 Nakuru,Quinoa,Cereals & grains,M,Marginal
@@ -3153,6 +3172,7 @@ Nakuru,Leucaena,Fodder & pasture,M,Marginal
 Nakuru,Gliricidia,Fodder & pasture,M,Marginal
 Nakuru,Calliandra,Fodder & pasture,S,Suitable
 Nakuru,Kikuyu grass,Fodder & pasture,S,Suitable
+Nakuru,Fodder oats,Fodder & pasture,S,Suitable
 Nakuru,Grevillea,Trees & agroforestry,S,Suitable
 Nakuru,Eucalyptus,Trees & agroforestry,S,Suitable
 Nakuru,Prunus africana,Trees & agroforestry,M,Marginal
@@ -3160,6 +3180,7 @@ Nakuru,Cypress,Trees & agroforestry,S,Suitable
 Nakuru,Pine,Trees & agroforestry,S,Suitable
 Nakuru,Croton megalocarpus,Trees & agroforestry,S,Suitable
 Nandi,Maize,Cereals & grains,S,Suitable
+Nandi,Oats,Cereals & grains,M,Marginal
 Nandi,Sweet corn baby corn,Cereals & grains,S,Suitable
 Nandi,Amaranth grain,Cereals & grains,S,Suitable
 Nandi,Quinoa,Cereals & grains,M,Marginal
@@ -3258,6 +3279,7 @@ Nandi,Leucaena,Fodder & pasture,M,Marginal
 Nandi,Gliricidia,Fodder & pasture,M,Marginal
 Nandi,Calliandra,Fodder & pasture,S,Suitable
 Nandi,Kikuyu grass,Fodder & pasture,S,Suitable
+Nandi,Fodder oats,Fodder & pasture,S,Suitable
 Nandi,Grevillea,Trees & agroforestry,S,Suitable
 Nandi,Eucalyptus,Trees & agroforestry,S,Suitable
 Nandi,Prunus africana,Trees & agroforestry,M,Marginal
@@ -3268,7 +3290,7 @@ Narok,Maize,Cereals & grains,S,Suitable
 Narok,Sorghum,Cereals & grains,M,Marginal
 Narok,Wheat,Cereals & grains,S,Suitable
 Narok,Barley,Cereals & grains,S,Suitable
-Narok,Oats,Cereals & grains,M,Marginal
+Narok,Oats,Cereals & grains,S,Suitable
 Narok,Sweet corn baby corn,Cereals & grains,S,Suitable
 Narok,Amaranth grain,Cereals & grains,S,Suitable
 Narok,Quinoa,Cereals & grains,M,Marginal
@@ -3369,6 +3391,7 @@ Narok,Leucaena,Fodder & pasture,M,Marginal
 Narok,Gliricidia,Fodder & pasture,M,Marginal
 Narok,Calliandra,Fodder & pasture,S,Suitable
 Narok,Kikuyu grass,Fodder & pasture,S,Suitable
+Narok,Fodder oats,Fodder & pasture,S,Suitable
 Narok,Grevillea,Trees & agroforestry,S,Suitable
 Narok,Eucalyptus,Trees & agroforestry,S,Suitable
 Narok,Prunus africana,Trees & agroforestry,M,Marginal
@@ -3472,6 +3495,7 @@ Nyamira,Leucaena,Fodder & pasture,M,Marginal
 Nyamira,Gliricidia,Fodder & pasture,M,Marginal
 Nyamira,Calliandra,Fodder & pasture,S,Suitable
 Nyamira,Kikuyu grass,Fodder & pasture,S,Suitable
+Nyamira,Fodder oats,Fodder & pasture,S,Suitable
 Nyamira,Grevillea,Trees & agroforestry,S,Suitable
 Nyamira,Eucalyptus,Trees & agroforestry,S,Suitable
 Nyamira,Prunus africana,Trees & agroforestry,M,Marginal
@@ -3480,7 +3504,7 @@ Nyamira,Pine,Trees & agroforestry,S,Suitable
 Nyandarua,Maize,Cereals & grains,S,Suitable
 Nyandarua,Wheat,Cereals & grains,S,Suitable
 Nyandarua,Barley,Cereals & grains,S,Suitable
-Nyandarua,Oats,Cereals & grains,M,Marginal
+Nyandarua,Oats,Cereals & grains,S,Suitable
 Nyandarua,Sweet corn baby corn,Cereals & grains,M,Marginal
 Nyandarua,Amaranth grain,Cereals & grains,S,Suitable
 Nyandarua,Quinoa,Cereals & grains,M,Marginal
@@ -3576,6 +3600,7 @@ Nyandarua,Leucaena,Fodder & pasture,M,Marginal
 Nyandarua,Gliricidia,Fodder & pasture,M,Marginal
 Nyandarua,Calliandra,Fodder & pasture,S,Suitable
 Nyandarua,Kikuyu grass,Fodder & pasture,S,Suitable
+Nyandarua,Fodder oats,Fodder & pasture,S,Suitable
 Nyandarua,Grevillea,Trees & agroforestry,S,Suitable
 Nyandarua,Eucalyptus,Trees & agroforestry,S,Suitable
 Nyandarua,Prunus africana,Trees & agroforestry,M,Marginal
@@ -3697,6 +3722,7 @@ Nyeri,Leucaena,Fodder & pasture,M,Marginal
 Nyeri,Gliricidia,Fodder & pasture,M,Marginal
 Nyeri,Calliandra,Fodder & pasture,S,Suitable
 Nyeri,Kikuyu grass,Fodder & pasture,S,Suitable
+Nyeri,Fodder oats,Fodder & pasture,S,Suitable
 Nyeri,Grevillea,Trees & agroforestry,S,Suitable
 Nyeri,Eucalyptus,Trees & agroforestry,S,Suitable
 Nyeri,Prunus africana,Trees & agroforestry,M,Marginal
@@ -3759,6 +3785,7 @@ Samburu,Brachiaria,Fodder & pasture,M,Marginal
 Samburu,Rhodes grass,Fodder & pasture,M,Marginal
 Samburu,Lucerne,Fodder & pasture,I,Irrigation only
 Samburu,Leucaena,Fodder & pasture,M,Marginal
+Samburu,Fodder oats,Fodder & pasture,M,Marginal
 Samburu,Neem,Trees & agroforestry,M,Marginal
 Samburu,Melia volkensii,Trees & agroforestry,M,Marginal
 Samburu,Croton megalocarpus,Trees & agroforestry,M,Marginal
@@ -3958,6 +3985,7 @@ Taita Taveta,Leucaena,Fodder & pasture,S,Suitable
 Taita Taveta,Gliricidia,Fodder & pasture,S,Suitable
 Taita Taveta,Calliandra,Fodder & pasture,M,Marginal
 Taita Taveta,Kikuyu grass,Fodder & pasture,M,Marginal
+Taita Taveta,Fodder oats,Fodder & pasture,M,Marginal
 Taita Taveta,Neem,Trees & agroforestry,S,Suitable
 Taita Taveta,Melia volkensii,Trees & agroforestry,S,Suitable
 Taita Taveta,Grevillea,Trees & agroforestry,M,Marginal
@@ -4161,6 +4189,7 @@ Tharaka Nithi,Leucaena,Fodder & pasture,S,Suitable
 Tharaka Nithi,Gliricidia,Fodder & pasture,S,Suitable
 Tharaka Nithi,Calliandra,Fodder & pasture,S,Suitable
 Tharaka Nithi,Kikuyu grass,Fodder & pasture,S,Suitable
+Tharaka Nithi,Fodder oats,Fodder & pasture,S,Suitable
 Tharaka Nithi,Neem,Trees & agroforestry,M,Marginal
 Tharaka Nithi,Melia volkensii,Trees & agroforestry,S,Suitable
 Tharaka Nithi,Grevillea,Trees & agroforestry,S,Suitable
@@ -4174,6 +4203,7 @@ Tharaka Nithi,Tamarind,Trees & agroforestry,M,Marginal
 Trans Nzoia,Maize,Cereals & grains,S,Suitable
 Trans Nzoia,Wheat,Cereals & grains,S,Suitable
 Trans Nzoia,Barley,Cereals & grains,S,Suitable
+Trans Nzoia,Oats,Cereals & grains,M,Marginal
 Trans Nzoia,Sweet corn baby corn,Cereals & grains,S,Suitable
 Trans Nzoia,Amaranth grain,Cereals & grains,S,Suitable
 Trans Nzoia,Quinoa,Cereals & grains,M,Marginal
@@ -4274,6 +4304,7 @@ Trans Nzoia,Leucaena,Fodder & pasture,M,Marginal
 Trans Nzoia,Gliricidia,Fodder & pasture,M,Marginal
 Trans Nzoia,Calliandra,Fodder & pasture,S,Suitable
 Trans Nzoia,Kikuyu grass,Fodder & pasture,S,Suitable
+Trans Nzoia,Fodder oats,Fodder & pasture,S,Suitable
 Trans Nzoia,Grevillea,Trees & agroforestry,S,Suitable
 Trans Nzoia,Eucalyptus,Trees & agroforestry,S,Suitable
 Trans Nzoia,Prunus africana,Trees & agroforestry,M,Marginal
@@ -4346,7 +4377,7 @@ Turkana,Neem,Trees & agroforestry,S,Suitable
 Uasin Gishu,Maize,Cereals & grains,S,Suitable
 Uasin Gishu,Wheat,Cereals & grains,S,Suitable
 Uasin Gishu,Barley,Cereals & grains,S,Suitable
-Uasin Gishu,Oats,Cereals & grains,M,Marginal
+Uasin Gishu,Oats,Cereals & grains,S,Suitable
 Uasin Gishu,Sweet corn baby corn,Cereals & grains,S,Suitable
 Uasin Gishu,Amaranth grain,Cereals & grains,S,Suitable
 Uasin Gishu,Quinoa,Cereals & grains,M,Marginal
@@ -4450,6 +4481,7 @@ Uasin Gishu,Leucaena,Fodder & pasture,M,Marginal
 Uasin Gishu,Gliricidia,Fodder & pasture,M,Marginal
 Uasin Gishu,Calliandra,Fodder & pasture,S,Suitable
 Uasin Gishu,Kikuyu grass,Fodder & pasture,S,Suitable
+Uasin Gishu,Fodder oats,Fodder & pasture,S,Suitable
 Uasin Gishu,Grevillea,Trees & agroforestry,S,Suitable
 Uasin Gishu,Eucalyptus,Trees & agroforestry,S,Suitable
 Uasin Gishu,Prunus africana,Trees & agroforestry,M,Marginal
@@ -4548,6 +4580,7 @@ Vihiga,Leucaena,Fodder & pasture,S,Suitable
 Vihiga,Gliricidia,Fodder & pasture,S,Suitable
 Vihiga,Calliandra,Fodder & pasture,S,Suitable
 Vihiga,Kikuyu grass,Fodder & pasture,M,Marginal
+Vihiga,Fodder oats,Fodder & pasture,M,Marginal
 Vihiga,Grevillea,Trees & agroforestry,S,Suitable
 Vihiga,Eucalyptus,Trees & agroforestry,S,Suitable
 Vihiga,Cypress,Trees & agroforestry,M,Marginal
@@ -4715,6 +4748,7 @@ West Pokot,Leucaena,Fodder & pasture,M,Marginal
 West Pokot,Gliricidia,Fodder & pasture,M,Marginal
 West Pokot,Calliandra,Fodder & pasture,S,Suitable
 West Pokot,Kikuyu grass,Fodder & pasture,S,Suitable
+West Pokot,Fodder oats,Fodder & pasture,S,Suitable
 West Pokot,Neem,Trees & agroforestry,M,Marginal
 West Pokot,Melia volkensii,Trees & agroforestry,M,Marginal
 West Pokot,Grevillea,Trees & agroforestry,S,Suitable
