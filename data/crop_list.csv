@@ -5,7 +5,7 @@ Millet,Cereals & grains,15,2,0,0,Baringo; Bungoma; Busia; Elgeyo Marakwet; Embu;
 Rice,Cereals & grains,2,1,12,0,Kirinyaga; Kisumu
 Wheat,Cereals & grains,7,4,0,0,Elgeyo Marakwet; Laikipia; Nakuru; Narok; Nyandarua; Trans Nzoia; Uasin Gishu
 Barley,Cereals & grains,7,1,0,0,Elgeyo Marakwet; Laikipia; Nakuru; Narok; Nyandarua; Trans Nzoia; Uasin Gishu
-Oats,Cereals & grains,0,8,0,0,
+Oats,Cereals & grains,6,7,0,0,Elgeyo Marakwet; Laikipia; Nakuru; Narok; Nyandarua; Uasin Gishu
 Sweet corn baby corn,Cereals & grains,36,3,8,0,Baringo; Bomet; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyeri; Siaya; Taita Taveta; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
 Amaranth grain,Cereals & grains,37,2,8,0,Baringo; Bomet; Bungoma; Busia; Elgeyo Marakwet; Embu; Homa Bay; Kajiado; Kakamega; Kericho; Kiambu; Kilifi; Kirinyaga; Kisii; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Siaya; Taita Taveta; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
 Quinoa,Cereals & grains,0,20,0,0,
@@ -182,6 +182,7 @@ Leucaena,Fodder & pasture,23,22,0,0,Baringo; Bungoma; Busia; Embu; Homa Bay; Kaj
 Gliricidia,Fodder & pasture,23,14,0,0,Baringo; Bungoma; Busia; Embu; Homa Bay; Kajiado; Kakamega; Kilifi; Kirinyaga; Kisumu; Kitui; Kwale; Laikipia; Lamu; Machakos; Makueni; Meru; Migori; Muranga; Siaya; Taita Taveta; Tharaka Nithi; Vihiga
 Calliandra,Fodder & pasture,23,14,0,0,Bomet; Bungoma; Elgeyo Marakwet; Embu; Kakamega; Kericho; Kiambu; Kirinyaga; Kisii; Laikipia; Meru; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot
 Kikuyu grass,Fodder & pasture,20,17,0,0,Bomet; Elgeyo Marakwet; Embu; Kericho; Kiambu; Kirinyaga; Kisii; Laikipia; Meru; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Tharaka Nithi; Trans Nzoia; Uasin Gishu; West Pokot
+Fodder oats,Fodder & pasture,20,9,0,0,Bomet; Elgeyo Marakwet; Embu; Kericho; Kiambu; Kirinyaga; Kisii; Laikipia; Meru; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Tharaka Nithi; Trans Nzoia; Uasin Gishu; West Pokot
 Neem,Trees & agroforestry,18,12,0,0,Baringo; Garissa; Homa Bay; Isiolo; Kilifi; Kisumu; Kitui; Kwale; Lamu; Machakos; Makueni; Mandera; Mombasa; Siaya; Taita Taveta; Tana River; Turkana; Wajir
 Melia volkensii,Trees & agroforestry,11,9,0,0,Baringo; Embu; Kajiado; Kilifi; Kitui; Machakos; Makueni; Meru; Taita Taveta; Tana River; Tharaka Nithi
 Grevillea,Trees & agroforestry,23,14,0,0,Bomet; Bungoma; Elgeyo Marakwet; Embu; Kakamega; Kericho; Kiambu; Kirinyaga; Kisii; Laikipia; Meru; Muranga; Nakuru; Nandi; Narok; Nyamira; Nyandarua; Nyeri; Tharaka Nithi; Trans Nzoia; Uasin Gishu; Vihiga; West Pokot

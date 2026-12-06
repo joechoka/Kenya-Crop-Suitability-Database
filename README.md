@@ -3,7 +3,7 @@
 A county-level reference dataset for Kenya's 47 counties that brings together two things:
 
 1. **County Aggregation and Industrial Parks (CAIPs):** where each park is (or is planned), its priority value chains and its status.
-2. **Crop suitability:** a rating of 194 crops, trees and ornamental plants for every county, grouped into 15 categories, based on agro-ecological zones (AEZ).
+2. **Crop suitability:** a rating of 195 crops, trees and ornamental plants for every county, grouped into 15 categories, based on agro-ecological zones (AEZ).
 
 It is built to support agribusiness planning, value-chain targeting and agricultural credit decisions, such as choosing where an aggregation centre, a processor or a credit guarantee product is likely to find a reliable supply base.
 
@@ -12,7 +12,7 @@ It is built to support agribusiness planning, value-chain targeting and agricult
 | File | What it holds |
 |---|---|
 | `data/caip_sites.csv` | One row per county: CAIP ward and site, value chains, status notes, AEZ zones and potential, AFA edible oil project coverage, nearest KALRO centre, sources |
-| `data/crop_suitability_matrix.csv` | Counties × 194 crops, one rating code per cell (wide format, for spreadsheets) |
+| `data/crop_suitability_matrix.csv` | Counties × 195 crops, one rating code per cell (wide format, for spreadsheets) |
 | `data/crop_suitability_long.csv` | The same ratings as one row per county and crop, with category and rating label (long format, for analysis and dashboards) |
 | `data/crop_list.csv` | Each crop with its category, the number of counties per rating, and the counties rated suitable |
 | `data/greenhouse_crops.csv` | 24 greenhouse and controlled-environment crops (greenhouses, shade nets, dark growing rooms for mushrooms, indoor racks) with their growing system, best and workable AEZs, altitude and temperature range, Kenyan production hubs, and the counties rated good or possible |

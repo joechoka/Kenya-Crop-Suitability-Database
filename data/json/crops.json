@@ -216,16 +216,22 @@
   "slug": "oats",
   "category": "Cereals & grains",
   "counties": {
-   "Suitable": [],
-   "Marginal": [
+   "Suitable": [
     "Elgeyo Marakwet",
     "Laikipia",
-    "Meru",
     "Nakuru",
     "Narok",
     "Nyandarua",
-    "Nyeri",
     "Uasin Gishu"
+   ],
+   "Marginal": [
+    "Bomet",
+    "Kericho",
+    "Kiambu",
+    "Meru",
+    "Nandi",
+    "Nyeri",
+    "Trans Nzoia"
    ],
    "Irrigation only": [],
    "Controlled environment": []
@@ -6855,6 +6861,48 @@
     "Makueni",
     "Migori",
     "Siaya",
+    "Taita Taveta",
+    "Vihiga"
+   ],
+   "Irrigation only": [],
+   "Controlled environment": []
+  }
+ },
+ {
+  "crop": "Fodder oats",
+  "slug": "fodder-oats",
+  "category": "Fodder & pasture",
+  "counties": {
+   "Suitable": [
+    "Bomet",
+    "Elgeyo Marakwet",
+    "Embu",
+    "Kericho",
+    "Kiambu",
+    "Kirinyaga",
+    "Kisii",
+    "Laikipia",
+    "Meru",
+    "Muranga",
+    "Nakuru",
+    "Nandi",
+    "Narok",
+    "Nyamira",
+    "Nyandarua",
+    "Nyeri",
+    "Tharaka Nithi",
+    "Trans Nzoia",
+    "Uasin Gishu",
+    "West Pokot"
+   ],
+   "Marginal": [
+    "Baringo",
+    "Bungoma",
+    "Kajiado",
+    "Kakamega",
+    "Machakos",
+    "Nairobi",
+    "Samburu",
     "Taita Taveta",
     "Vihiga"
    ],

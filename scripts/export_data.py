@@ -18,7 +18,7 @@ put('Vegetables','Tomatoes Onions Cabbages_kale Leafy_vegetables_ALVs Carrots Fr
 put('Herbs & spices','Basil Coriander_dhania Mint Parsley Dill Rosemary Thyme Lemongrass Ginger Turmeric Black_pepper Cloves Cinnamon Vanilla Cardamom Paprika Birds_eye_chilli Nutmeg Fenugreek Cumin Oregano Sage Chives')
 put('Essential oils & medicinal','Mukombero_Mondia_whitei Lavender Chamomile Rose_geranium Tea_tree Citronella Vetiver Artemisia Roselle_hibiscus')
 put('Mushrooms','Mushrooms_oyster Mushrooms_button')
-put('Fodder & pasture','Napier_grass Brachiaria Rhodes_grass Lucerne Desmodium Leucaena Gliricidia Calliandra Kikuyu_grass')
+put('Fodder & pasture','Napier_grass Brachiaria Rhodes_grass Lucerne Desmodium Leucaena Gliricidia Calliandra Kikuyu_grass Fodder_oats')
 put('Trees & agroforestry','Neem Melia_volkensii Grevillea Eucalyptus Prunus_africana Baobab Casuarina Cypress Pine Croton_megalocarpus Tamarind')
 put('Floriculture & ornamentals','Cut_flowers Roses Carnations Chrysanthemums Alstroemeria Gypsophila Hypericum Summer_flowers Lilies_and_bulbs Proteas Tuberose Cut_foliage Flower_cuttings_young_plants Potted_and_indoor_foliage Orchids Succulents_and_cacti Ornamental_nursery_landscaping')
 miss=[c for c in crops if c not in CAT]; assert not miss, miss
